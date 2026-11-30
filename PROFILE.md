@@ -33,6 +33,7 @@ El split A/B alterna cada semana:
 - **Nutrición:** target **170-190 g de proteína/día** (peso × 1.9). **⛔ Sin whey ni barritas
   proteicas — le disparan acné.** Detalle completo en `NUTRITION.md`.
 - **Trabajo:** Desde casa, 8-10 hs/día sentado.
+- **Receso de fútbol:** todo diciembre 2026 sin jugar; vuelta estimada a mediados de enero 2027.
 - **Fútbol 3×/semana** (martes, jueves, sábado) → cubre el volumen de tren inferior.
   NO se programa pierna en el gym salvo Leg Extension en superset.
 

@@ -12,12 +12,16 @@
   **Extra lun 30 · B mar 01 · descanso mié 02 · A vie 04 · Extra dom 06.**
 - **Última sesión registrada:** Workout A, vie 27/11 (`ac1ee55c-ee90-4498-a81c-5660980f238b`).
 - **Rutinas de Hevy sincronizadas con este plan:** 30/11/2026 (A, B y Extra: slot de pierna reacomodado a la semana rearmada).
+- **⚽ SIN FÚTBOL todo diciembre (dicho por Manuel el 30/11); vuelve probablemente a mediados
+  de enero.** Mientras dure: no hay "víspera de partido" ni "piernas cargadas del partido" (el
+  cap de pierna sigue en 8), los martes, jueves y sábados quedan libres, y la fatiga total
+  baja. Confirmar la fecha de vuelta antes de armar el bloque que la incluya.
 - Historial de bloques: Meso 1 25/05 → 04/07 · Meso 2 03/08 → 13/09 · Meso 3 14/09 → 04/10 ·
   viaje USA 05-24/10 · re-entrada 25/10 → 01/11.
 
 ## Calendario Meso 4 (semanas lun→dom)
 Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Extra**
-(lun · mié · vie · dom). Fútbol: mar, jue, sáb (partido).
+(lun · mié · vie · dom). Fútbol: mar, jue, sáb (partido) — **suspendido en diciembre**.
 
 | Semana | Fechas | Sesiones · foco |
 |---|---|---|
@@ -105,6 +109,11 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
   OHP 3×8 @ 47.5 · row → 72.5.
 - **Cierre del Meso 4 (13/12):** resumen, rotación de 2-3 accesorios por rutina, plan para las
   fiestas.
+- **Meso 5 sin fútbol (14/12 → mediados de enero): decisión de Manuel** — aprovechar la ventana
+  para sumar trabajo de pierna y/o reordenar los días (hoy condicionados por el fútbol), o
+  dejar todo igual. Definir antes del cierre del Meso 4.
+- **Deload de la semana 6:** evaluar al llegar; sin fútbol la fatiga es menor, pero el Meso 3
+  no tuvo deload propio (lo cubrió el viaje) → no saltearlo.
 - **Decisiones de Manuel a definir** (propuestas el 24/11, sin aplicar): 3:00 de descanso en
   compuestos · criterio de subida por las dos primeras series · +3 series de tríceps directo ·
   protocolo de mantenimiento para viajes.
