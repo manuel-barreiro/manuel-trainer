@@ -19,6 +19,29 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Extra — Lunes 30/11/2026 (Meso 4, semana 5 — pico; el Extra del dom 29 corrido, 2 días de descanso)
+🔗 hevy.com/workout/e72a750d-8592-49c7-b4dc-5b26d103744d
+
+**Lecturas (7 de 9 en objetivo y en cap — bench y lateral concretan el salto de peso):**
+- **✅ Bench 70 × 10/10/10 @ 7.5/7.5/8** — techo del rango en cap, con el mismo RPE que el 3×9 del 22/11
+  → **rebote a 72.5 × 3×8** (peso de cierre del Meso 3, piso del rango).
+- **✅ Pull-Up 6/6/5 @ 7.5/8/8** — una rep más que el 22/11 (6/5/5) y en cap → 6/6/6.
+- **✅ Leg Curl 56 × 10/10/10 @ 7.5/7.5/8** — consolidado (el 27/11 la 3ª fue a 8.5) → 3×11 el vie 04 en el A.
+- **✅ Lateral DB 12.5 × 15/15/15 @ 7.5/8/8.5** — techo del rango en cap → **14 × 3×12**.
+- **✅ Preacher 34 × 10/10/10 @ 7.5/8/8.5** — medio punto abajo en las tres (22/11: 8/8.5/9) → 3×11.
+- **🔁 OH Triceps 35 × 12/12/12 @ 7/7.5/10** — techo del rango pero la última al fallo (22/11: 3×11 @
+  7.5/8/8.5) → consolidar 3×12 con la última ≤9 antes de pasar a 40.
+- **🚩 Wrist Curl 20 × 10/10/10 @ 7/8/8.5** — pautado 18 × 3×14. Los 20 kg no figuran en `EQUIPMENT.md`
+  (15 → 17.5 → 18): ¿subió a propósito con otra barra/discos o es mislog? **Sin confirmar** → el objetivo
+  queda igual: 18 × 3×14.
+- Resto en objetivo: Crunch 15 × 3×15 @ 7/7.5/8 · Oblique 3×15 @ 7/7.5/8.
+
+**Contexto:** lunes con dos días de descanso (no fue el dom 29 por cansancio). Mañana mar 01 va el B, día
+seguido. Registrado por la tarea programada; reescritas en Hevy Extra (pierna del dom 06 = Leg Extension)
+y A (leg curl del vie 04 → 3×11).
+
+---
+
 ## ✅ Workout A — Viernes 27/11/2026 (Meso 4, semana 4 — sesión 3; víspera de partido)
 🔗 hevy.com/workout/ac1ee55c-ee90-4498-a81c-5660980f238b
 

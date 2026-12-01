@@ -10,8 +10,8 @@
 - **AHORA: semana 5 (lun 30/11 → dom 06/12) — pico.** Semana REARMADA el 30/11 (pedido de
   Manuel): no fue el dom 29 por cansancio y el mar 01/12 no tiene fútbol →
   **Extra lun 30 · B mar 01 · descanso mié 02 · A vie 04 · Extra dom 06.**
-- **Última sesión registrada:** Workout A, vie 27/11 (`ac1ee55c-ee90-4498-a81c-5660980f238b`).
-- **Rutinas de Hevy sincronizadas con este plan:** 30/11/2026 (A, B y Extra: slot de pierna reacomodado a la semana rearmada).
+- **Última sesión registrada:** Workout Extra, lun 30/11 (`e72a750d-8592-49c7-b4dc-5b26d103744d`).
+- **Rutinas de Hevy sincronizadas con este plan:** 30/11/2026, tras el Extra (Extra y A reescritas y verificadas; B sin cambios).
 - **⚽ SIN FÚTBOL todo diciembre (dicho por Manuel el 30/11); vuelve probablemente a mediados
   de enero.** Mientras dure: no hay "víspera de partido" ni "piernas cargadas del partido" (el
   cap de pierna sigue en 8), los martes, jueves y sábados quedan libres, y la fatiga total
@@ -29,7 +29,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | 2 | 09/11 → 15/11 | ~~B~~ ❌ Pinamar · Extra ✅ (mar 10) · B ✅ (mié 11) · A ✅ (vie 13) · Extra ✅ (dom 15) |
 | 3 | 16/11 → 22/11 | B ✅ · A ✅ · B ✅ · Extra ✅ |
 | **4** | 23/11 → 29/11 | A ✅ (lun 23) · B ✅ (mié 25) · A ✅ (vie 27) · ~~Extra (dom 29)~~ ❌ cansancio → pasa al lun 30 |
-| **5** | 30/11 → 06/12 | **Extra (lun 30)** · B (mar 01, sin fútbol) · descanso (mié 02) · A (vie 04) · Extra (dom 06) — **pico** (rearmada) |
+| **5** | 30/11 → 06/12 | Extra ✅ (lun 30) · B (mar 01, sin fútbol) · descanso (mié 02) · A (vie 04) · Extra (dom 06) — **pico** (rearmada) |
 | 6 | 07/12 → 13/12 | A · B · A · Extra — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
 
 ## Reglas del bloque (además de la skill)
@@ -47,7 +47,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
   pierna: las 3 ≤8.
 - **Regla de rebote:** un lift que todavía está debajo del cierre del Meso 3 y toca el techo del
   rango en cap salta directo al peso de cierre (es fuerza que vuelve) y entra en el **piso del
-  rango**. Quedan: bench → 72.5 × 3×8, OHP → 47.5 × 3×6. (Row: rebote a 70 gatillado el 25/11.)
+  rango**. Quedan: OHP → 47.5 × 3×6. (Row: rebote a 70 gatillado el 25/11 · bench: rebote a 72.5 gatillado el 30/11.)
 - **Semana 5 (pico):** mismas series y mismos caps; es la semana para concretar los saltos
   pendientes. **Semana 6 (deload):** 2 series por ejercicio, -10%, RPE 5-6.
 - **Carries:** al completar 3×60" → +2 kg y vuelta al piso del rango (A: 50" · B: 45").
@@ -73,7 +73,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 |---|---|---|---|---|---|
 | Incline DB Press | 27/11: 30 × 8/8/7 @ 7.5/8/8 ✅ | 30 × 3×8 | 3×6-12 → 3×8 limpio → sumar reps | ≤8 | Las 3 a RPE ≤8 |
 | Chin-Up (+2 aproximaciones) | 27/11: 8/7/7 @ 7.5/8/**9** | BW × 8/7/7 | consolidar → 3×6-8 → 3×8 limpio | ≤8 estricto | 2 aproximaciones antes · cortar la 3ª en RPE 8 |
-| 🦵 Pierna (vie = Leg Curl) | curl 27/11: 56 × 3×10 @ 7.5/8/**8.5** · ext 25/11: 91 × 3×12 ✅ | curl 56 × 3×10 (lo pendiente hoy; el Extra del lun 30 puede moverlo) | curl 3×8-12 · ext 3×12-15 | 8 | Viernes = curl · víspera de partido: cap 8 estricto |
+| 🦵 Pierna (vie = Leg Curl) | curl 30/11: 56 × 3×10 @ 7.5/7.5/8 ✅ · ext 25/11: 91 × 3×12 ✅ | curl 56 × 3×11 | curl 3×8-12 · ext 3×12-15 | 8 | Viernes = curl · las 3 a RPE ≤8 |
 | Seated Cable Row (V) | 27/11: 54.4 × 3×12 @ 7.5/8/**8.5** | 54.4 × 3×12 | consolidar → 3×10-12 → 130 lb | 7-8 | 120 lb · consolidar: las 3 a RPE ≤8 |
 | OH Single Carry | 27/11: 24 × 45" · 22 × 45" · 22 × 45" 🚩 (sin confirmar) | 22 × 3×60" | 3×50-60" → 24 kg × 50" | — | Objetivo 60" con 22 kg |
 | Seated Incline Curl (DB) | 27/11: 14 × 3×11 @ 7.5/7.5/**9.5** | 14 × 3×11 | consolidar → 3×10-12 → siguiente mancuerna | 8 (última 9) | Consolidar: última hasta RPE 9 |
@@ -84,25 +84,25 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Ejercicio | Último | Próximo objetivo | Rango → siguiente paso | Cap | Consigna |
 |---|---|---|---|---|---|
 | OHP (Barbell) | 25/11: 45 × 8/8/7 @ 7.5/8/8 ✅ | 45 × 3×8 | 3×6-8 → 3×8 limpio → 47.5 | ≤8 | Las 3 a RPE ≤8 → sube a 47.5 · si la 1ª sale a 8, hacer 8/8/7 |
-| 🦵 Pierna (mar = Leg Extension, semana rearmada) | ext 25/11: 91 × 3×12 ✅ · curl 27/11: 56 × 3×10 @ 7.5/8/**8.5** | ext 91 × 3×13 | curl 3×8-12 · ext 3×12-15 | 8 | Martes = extensión |
+| 🦵 Pierna (mar = Leg Extension, semana rearmada) | ext 25/11: 91 × 3×12 ✅ · curl 30/11: 56 × 3×10 ✅ | ext 91 × 3×13 | curl 3×8-12 · ext 3×12-15 | 8 | Martes = extensión |
 | Pendlay Row (Barbell) | 25/11: 67.5 × 3×10 @ 7/7.5/8 ✅ | **70 × 3×8** (rebote) | 3×8-10 → 72.5 | ≤8 | Sube a 70 · piso del rango |
 | Cable Lateral Raise (1 brazo) | 25/11: 10 × 3×13 @ 7.5/8.5/8.5 | 10 × 3×13 | consolidar → 3×10-15 → siguiente placa | 8 (última 9) | Máquina de 10 kg · consolidar: primeras dos a RPE 8 |
 | Suitcase Carry | 25/11: 22 × 3×60" ✅ | **24 × 3×45"** | 3×45-60" → 26 kg (?) | — | Sube a 24 · objetivo 45" |
 | Weighted Dips | 25/11: +15 × 3×9 @ 7.5/8/8.5 ✅ | +15 × 3×10 | 3×8-12 → +20 | 7-8 (última 8.5) | Última serie hasta 8.5 |
 | Hanging Leg Raise | 25/11: 3×13 @ 8/8/8.5 | BW × 3×13 | consolidar → 3×10-15 | 7-8 | Consolidar: las 3 a RPE ≤8 |
 
-### Extra — próxima: lun 30/11 (el del dom 29, corrido) · después dom 06/12
+### Extra — próxima: dom 06/12 (semana 5, pico)
 | Ejercicio | Último | Próximo objetivo | Rango → siguiente paso | Cap | Consigna |
 |---|---|---|---|---|---|
-| Pull-Up — SIEMPRE 1º (+2 aproximaciones) | 22/11: 6/5/5 @ ≤8 ✅ | BW × 6/6/5 | 3×5-8 | ≤8 estricto | 2 aproximaciones antes · cortar en RPE 8 |
-| Bench Press | 22/11: 70 × 3×9 @ 7.5/7.5/8 ✅ | 70 × 3×10 | 3×8-10 → 72.5 → 75 | ≤8 | Las 3 a RPE ≤8 → sube a 72.5 |
-| 🦵 Pierna (lun 30 = Leg Curl, superset con lateral) | curl 27/11: 56 × 3×10 @ 7.5/8/**8.5** · ext 25/11: 91 × 3×12 ✅ | curl 56 × 3×10 (el dom 06 vuelve la extensión: 91 × 3×13, o 3×14 si el mar sale en cap) | curl 3×8-12 · ext 3×12-15 | 8 | Lunes = curl · consolidar 3×10 |
-| Lateral Raise (DB) | 22/11: 12.5 × 3×14 | 12.5 × 3×15 | 3×12-15 → 14 | 8 (última 9) | Última serie hasta RPE 9 |
-| Preacher Curl | 22/11: 34 × 3×10 @ 8/8.5/9 | 34 × 3×10 | consolidar → 3×10-12 | 8 (última 9) | Consolidar: primeras dos a RPE 8 |
-| Overhead Triceps Ext (cable) | 22/11: 35 × 3×11 | 35 × 3×12 | 3×10-12 → 40 | 8 (última 9) | Polea habitual |
-| Wrist Curl | 22/11: 18 × 3×13 | 18 × 3×14 | 3×12-15 | 8 (última 9) | — |
-| Crunch (Weighted) | 22/11: 15 × 3×15 | 15 × 3×15 | referencia fija | 7-8 | — |
-| Oblique Crunch | 22/11: 3×15 | BW × 3×15 | — | 7-8 | — |
+| Pull-Up — SIEMPRE 1º (+2 aproximaciones) | 30/11: 6/6/5 @ 7.5/8/8 ✅ | BW × 6/6/6 | 3×5-8 | ≤8 estricto | 2 aproximaciones antes · cortar en RPE 8 |
+| Bench Press | 30/11: 70 × 3×10 @ 7.5/7.5/8 ✅ | **72.5 × 3×8** (rebote) | 3×8-10 → 75 | ≤8 | Sube a 72.5 · piso del rango |
+| 🦵 Pierna (dom 06 = Leg Extension, superset con lateral) | curl 30/11: 56 × 3×10 @ 7.5/7.5/8 ✅ · ext 25/11: 91 × 3×12 ✅ | ext 91 × 3×13 (lo pendiente hoy; el B del mar 01 puede moverlo) | curl 3×8-12 · ext 3×12-15 | 8 | Domingo = extensión |
+| Lateral Raise (DB) | 30/11: 12.5 × 3×15 @ 7.5/8/8.5 ✅ | **14 × 3×12** | 3×12-15 → siguiente mancuerna | 8 (última 9) | Sube a 14 · piso del rango |
+| Preacher Curl | 30/11: 34 × 3×10 @ 7.5/8/8.5 ✅ | 34 × 3×11 | 3×10-12 → 36.5 (?) | 8 (última 9) | Última serie hasta RPE 9 |
+| Overhead Triceps Ext (cable) | 30/11: 35 × 3×12 @ 7/7.5/**10** | 35 × 3×12 | consolidar → 3×10-12 → 40 | 8 (última 9) | Polea habitual · consolidar: última hasta 9 |
+| Wrist Curl | 30/11: 20 × 3×10 @ 7/8/8.5 🚩 (peso sin confirmar) · 22/11: 18 × 3×13 | 18 × 3×14 | 3×12-15 | 8 (última 9) | Pautado 18 × 3×14 hasta confirmar los 20 kg |
+| Crunch (Weighted) | 30/11: 15 × 3×15 ✅ | 15 × 3×15 | referencia fija | 7-8 | — |
+| Oblique Crunch | 30/11: 3×15 ✅ | BW × 3×15 | — | 7-8 | — |
 
 ## Pendientes
 - **Del Meso 3 (objetivos del bloque):** bench → 75 · incline 30 → 3×12 · chin-up 3×8 limpio ·
@@ -121,3 +121,6 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 - **A confirmar con Manuel (A del 27/11):** OH Carry salió 24 × 45" · 22 × 45" · 22 × 45" con 22 × 3×60"
   pautado — ¿la primera con 24 fue a propósito o mislog?, ¿por qué 45"? Hasta que lo aclare, el
   objetivo sigue en 22 × 3×60".
+- **A confirmar con Manuel (Extra del 30/11):** Wrist Curl salió 20 × 3×10 con 18 × 3×14 pautado, y los
+  20 kg no figuran en `EQUIPMENT.md` — ¿subió a propósito (con qué barra/discos) o es mislog? Hasta que lo
+  aclare, el objetivo sigue en 18 × 3×14.
