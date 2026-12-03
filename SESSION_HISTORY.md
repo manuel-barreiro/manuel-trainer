@@ -19,6 +19,53 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout A — Miércoles 02/12/2026 (Meso 4, semana 5 — pico; adelantado del vie 04, tercer día seguido)
+🔗 hevy.com/workout/f51b4228-904d-431c-bf1f-05c5b74019ae
+
+**Lecturas (8 de 8 con las reps pautadas, 5 en cap — carry completo, curl y chin-up limpios):**
+- **✅ Chin-Up 8/7/7 @ 7.5/7.5/8** — mismas reps que el 27/11 con la 3ª en 8 (era 9): en cap → 8/8/7.
+- **✅ Leg Curl 56 × 11/11/11 @ 7.5/7.5/8** — en cap → 3×12 (techo del rango). Fue miércoles (día de
+  extensión), pero la rutina estaba cargada para el viernes; la semana cierra 6 y 6 igual.
+- **✅ OH Carry 22 × 3×60"** — minuto completo → **24 kg × 3×50"**. Nota de Manuel: "llego muy con lo
+  justo, sobretodo con el brazo izq".
+- **✅ Incline Curl 14 × 11/11/11 @ 7.5/8/9** — la última volvió al cap (27/11: 9.5) → 3×12.
+- **✅ Rear Delt 14 × 15/15/15 @ 7.5/8/8.5** — techo del rango en cap → toca subir, pero la mancuerna que
+  sigue a la de 14 no está confirmada (¿15?) → queda 14 × 3×15 hasta confirmar.
+- **🔁 Incline 30 × 8/8/8 @ 7.5/8/8.5** — sumó la rep de la 3ª (27/11: 8/8/7 @ 7.5/8/8) pero a 8.5 →
+  consolidar 3×8.
+- **🔁 Cable Row 54.4 × 12/12/12 @ 7.5/8/8.5** — calcado del 27/11 → consolidar 3×12 (Hevy lo guardó
+  como 55 kg; es la placa de 120 lb).
+- **🔁 Ab Wheel 14/14/14 @ 7.5/8/8.5** — igual que el 27/11 → repetir 3×14.
+
+**Contexto:** tercer día seguido (Extra lun · B mar · A mié); el miércoles era descanso y el A estaba para
+el viernes 04. Aun así 5 de 8 en cap, mejor que el A del 27/11 (2 de 8). Registrado por la tarea programada;
+como la próxima A es el lun 07/12, la rutina quedó cargada con el DELOAD (2 series, ~-10%, RPE 5-6).
+
+---
+
+## ✅ Workout B — Martes 01/12/2026 (Meso 4, semana 5 — pico; día seguido al Extra)
+🔗 hevy.com/workout/f8d6cfc6-3957-4428-9988-f442cde0a9fc
+
+**Lecturas (reps pautadas en todo; 3 de 7 en cap — el row confirma el rebote, el OHP no llega a 47.5):**
+- **✅ Row 70 × 8/8/8 @ 7.5/7.5/8** — el peso de cierre del Meso 3 entró en cap → 3×9.
+- **✅ Suitcase 24 × 3×45"** — primer día con 24 → 3×50".
+- **✅ Dips +15 × 10/10/10 @ 7.5/8/8.5** — en cap (última ≤8.5), mismo RPE que el 3×9 del 25/11 → 3×11.
+- **🔁 OHP 45 × 8/8/8 @ 7.5/8/8.5** — completó el 3×8 (25/11: 8/8/7 @ 7.5/8/8) pero la 3ª fuera de cap →
+  no se gatilla el salto a 47.5; consolidar 45 × 3×8.
+- **🔁 Leg Ext 91 × 13/13/13 @ 7.5/8/8.5** — la 3ª medio punto arriba del cap de pierna → repetir 3×13
+  (el dom 06 en el Extra).
+- **🔁 HLR 13/13/13 @ 7.5/8/8.5** — la 1ª bajó medio punto (25/11: 8/8/8.5), la última sigue en 8.5 →
+  repetir 3×13.
+- **🚩 Cable Lateral 7.5 × 10/10/10 @ 8/8/8.5** — pautado 10 × 3×13 en la máquina de siempre. Nota de
+  Manuel: "cambie de polea porque estaba busy y 10 era super pesado, hasta siento que 7,5 era mas que el
+  10 de la otra polea que hago siempre". Otra polea, no comparable → el objetivo queda igual: 10 × 3×13.
+
+**Contexto:** día seguido al Extra del lunes. Las tres series que salieron de cap fueron todas la 3ª y por
+medio punto. Registrado por la tarea programada junto con el A del 02/12; la próxima B es el mié 09/12 →
+rutina cargada con el DELOAD.
+
+---
+
 ## ✅ Extra — Lunes 30/11/2026 (Meso 4, semana 5 — pico; el Extra del dom 29 corrido, 2 días de descanso)
 🔗 hevy.com/workout/e72a750d-8592-49c7-b4dc-5b26d103744d
 
