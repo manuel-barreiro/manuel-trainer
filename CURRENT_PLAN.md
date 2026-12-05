@@ -10,10 +10,14 @@
 - **AHORA: semana 5 (lun 30/11 → dom 06/12) — pico.** Semana rearmada el 30/11 y vuelta a mover
   por Manuel: hizo **Extra lun 30 · B mar 01 · A mié 02** (tres días seguidos; el A estaba
   pautado para el vie 04). Pedido de Manuel el 03/12: la semana es BAB (alterna con la 4, que fue
-  ABA) → quedan **B vie 04 · Extra dom 06**; jue 03 y sáb 05 = descanso.
+  ABA). El B del vie 04 no se hizo → Manuel lo corre al **sáb 05** y hace el **Extra el dom 06**
+  (días seguidos, avisado por él el 05/12).
+- **Semana 6 (deload) reordenada por Manuel el 05/12:** oficina mié 09 y jue 10, feriado lun 07 y
+  mar 08 → **A lun 07 · B mar 08 · A vie 11 · Extra dom 13**. Con el fin de semana quedan 4 días
+  seguidos (sáb B · dom Extra · lun A · mar B); los dos últimos son deload a RPE 5-6.
 - **Última sesión registrada:** Workout A, mié 02/12 (`f51b4228-904d-431c-bf1f-05c5b74019ae`).
 - **Rutinas de Hevy sincronizadas con este plan:** 03/12/2026 (A con el DELOAD de la semana 6; B vuelta al
-  pico para el vie 04, pierna = Leg Curl; Extra con el pico del dom 06). Tras el B del viernes,
+  pico para el sáb 05, pierna = Leg Curl; Extra con el pico del dom 06). Tras el B del sábado,
   B pasa a deload.
 - **⚽ SIN FÚTBOL todo diciembre (dicho por Manuel el 30/11); vuelve probablemente a mediados
   de enero.** Mientras dure: no hay "víspera de partido" ni "piernas cargadas del partido" (el
@@ -32,8 +36,8 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | 2 | 09/11 → 15/11 | ~~B~~ ❌ Pinamar · Extra ✅ (mar 10) · B ✅ (mié 11) · A ✅ (vie 13) · Extra ✅ (dom 15) |
 | 3 | 16/11 → 22/11 | B ✅ · A ✅ · B ✅ · Extra ✅ |
 | **4** | 23/11 → 29/11 | A ✅ (lun 23) · B ✅ (mié 25) · A ✅ (vie 27) · ~~Extra (dom 29)~~ ❌ cansancio → pasa al lun 30 |
-| **5** | 30/11 → 06/12 | Extra ✅ (lun 30) · B ✅ (mar 01) · A ✅ (mié 02) · B (vie 04) · Extra (dom 06) — **pico** (BAB + Extra del dom 29 corrido) |
-| 6 | 07/12 → 13/12 | A (lun 07) · B (mié 09) · A (vie 11) · Extra (dom 13) — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
+| **5** | 30/11 → 06/12 | Extra ✅ (lun 30) · B ✅ (mar 01) · A ✅ (mié 02) · B (sáb 05, corrido del vie 04) · Extra (dom 06) — **pico** (BAB + Extra del dom 29 corrido) |
+| 6 | 07/12 → 13/12 | A (lun 07) · B (mar 08) · A (vie 11) · Extra (dom 13) — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
 
 ## Reglas del bloque (además de la skill)
 - **🦵 Pierna por DÍA DE SEMANA, no por rutina:** Lun y Vie = **Leg Curl** · Mié y Dom =
@@ -41,8 +45,10 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
   (víspera del partido): cap 8 estricto. Extensión del domingo: saltear si el partido dejó las
   piernas cargadas.
   **Semana 5 (como salió):** lun 30 curl (Extra) · mar 01 extensión (B) · mié 02 curl (A, la
-  rutina estaba cargada para el viernes) · vie 04 curl (B) · dom 06 extensión (Extra) → 9 de curl
+  rutina estaba cargada para el viernes) · sáb 05 curl (B, corrido del vie 04) · dom 06 extensión (Extra) → 9 de curl
   y 6 de extensión por la sesión extra de la semana.
+  **Semana 6 (deload):** lun 07 curl (A) · mar 08 extensión (B, ocupa el lugar del miércoles) ·
+  vie 11 curl (A) · dom 13 extensión (Extra) → 4 y 4 series.
 - **Tres días seguidos (lun 30 Extra → mar 01 B → mié 02 A):** fuera de la regla de ≥1 día de
   descanso; el miércoles era descanso obligatorio. Las series que salieron de cap el 01 y el 02
   se leen con ese contexto (fatiga, no estancamiento). Jueves 03 de descanso antes del B del vie 04.
@@ -71,7 +77,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 > "Próximo objetivo" es lo que está cargado en la rutina de Hevy. "Consigna" es la idea de la
 > nota del ejercicio en la app (allá puede ser más larga; todo ejercicio lleva nota). Doble progresión dentro del rango; subir peso cuando las 3
 > series tocan el techo con todas en cap.
-> **A ya está en DELOAD (semana 6); B pasa a deload tras el vie 04:** en A el "Próximo objetivo" es el deload cargado en Hevy
+> **A ya está en DELOAD (semana 6); B pasa a deload tras el sáb 05:** en A el "Próximo objetivo" es el deload cargado en Hevy
 > (2 series, ~-10% a un peso que exista, RPE 5-6; BW = menos reps) y la columna "Post-deload"
 > guarda el objetivo de progresión que quedó pendiente para retomar después.
 
@@ -87,11 +93,11 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Rear Delt Reverse Fly (DB) | 02/12: 14 × 3×15 @ 7.5/8/8.5 ✅ (techo en cap) | 12 × 2×15 | 14 × 3×15 hasta confirmar la mancuerna que sigue (¿15?) | 3×10-15 → subir | 8 (última 9) | DELOAD · RPE 5-6 |
 | Ab Wheel | 02/12: 3×14 @ 7.5/8/**8.5** | BW × 2×10 | BW × 3×14 | consolidar → 3×12-15 → más dificultad | 7-8 | DELOAD · RPE 5-6 |
 
-### Workout B — próxima: vie 04/12 (semana 5, pico) · después mié 09/12 (DELOAD)
-| Ejercicio | Último | Próximo objetivo | Deload (mié 09/12) | Rango → siguiente paso | Cap | Consigna |
+### Workout B — próxima: sáb 05/12 (semana 5, pico; corrido del vie 04) · después mar 08/12 (DELOAD)
+| Ejercicio | Último | Próximo objetivo | Deload (mar 08/12) | Rango → siguiente paso | Cap | Consigna |
 |---|---|---|---|---|---|---|
 | OHP (Barbell) | 01/12: 45 × 8/8/8 @ 7.5/8/**8.5** | 45 × 3×8 | 40 × 2×8 | consolidar → 3×6-8 → 47.5 | ≤8 | Las 3 a RPE ≤8 → sube a 47.5 · si la 2ª va a 8, cerrar 8/8/7 |
-| 🦵 Pierna (vie = Leg Curl) | curl 02/12: 56 × 3×11 @ 7.5/7.5/8 ✅ · ext 01/12: 91 × 3×13 @ 7.5/8/**8.5** | curl 56 × 3×12 | ext 84 × 2×12 (mié = extensión) | curl 3×8-12 → 63 (?) · ext 3×12-15 | 8 | Viernes = curl · las 3 a RPE ≤8 |
+| 🦵 Pierna (sáb 05 = Leg Curl, la del viernes) | curl 02/12: 56 × 3×11 @ 7.5/7.5/8 ✅ · ext 01/12: 91 × 3×13 @ 7.5/8/**8.5** | curl 56 × 3×12 | ext 84 × 2×12 (mar 08 = extensión) | curl 3×8-12 → 63 (?) · ext 3×12-15 | 8 | Viernes = curl · las 3 a RPE ≤8 |
 | Pendlay Row (Barbell) | 01/12: 70 × 3×8 @ 7.5/7.5/8 ✅ | 70 × 3×9 | 62.5 × 2×8 | 3×8-10 → 72.5 | ≤8 | Las 3 a RPE ≤8 |
 | Cable Lateral Raise (1 brazo) | 01/12: 7.5 × 3×10 @ 8/8/8.5 🚩 (otra polea, no comparable) · 25/11: 10 × 3×13 @ 7.5/8.5/8.5 | 10 × 3×13 | 10 × 2×10 | consolidar → 3×10-15 → siguiente placa | 8 (última 9) | Máquina de 10 kg · consolidar: primeras dos a RPE 8 |
 | Suitcase Carry | 01/12: 24 × 3×45" ✅ | 24 × 3×50" | 22 × 2×45" | 3×45-60" → 26 kg (?) | — | Objetivo 50" con 24 |
@@ -125,7 +131,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
   compuestos · criterio de subida por las dos primeras series · +3 series de tríceps directo ·
   protocolo de mantenimiento para viajes.
 - **Equipamiento a confirmar:** qué mancuerna de carry sigue a la de 24 kg.
-- **Deload cargado:** A ya tiene en Hevy el deload de la semana 6; B se carga tras el vie 04. Si Manuel quiere
+- **Deload cargado:** A ya tiene en Hevy el deload de la semana 6; B se carga tras el sáb 05. Si Manuel quiere
   adelantarlo, estirarlo o cambiar algún peso, avisar y se reescriben. El Extra pasa a deload
   recién después del dom 06.
 - **Equipamiento a confirmar:** qué mancuerna sigue a la de 14 para el rear delt (¿15?) — el
