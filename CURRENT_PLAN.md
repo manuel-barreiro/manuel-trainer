@@ -67,7 +67,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 - **Fijas:** ≥1 día de descanso entre sesiones de gym · chin-up y pull-up con 2 series de
   aproximación · pull-up SIEMPRE 1º en el Extra · confirmar mislogs/equipamiento antes de
   cambiar el plan · antes de diagnosticar estancamiento, mirar la tendencia de carga.
-- **Lateral:** B = polea, siempre la máquina de 10 kg · Extra = mancuerna en superset con la
+- **Lateral:** B = polea (la de siempre con 10 o la de la entrada con 7.5, la que esté libre; progresiones separadas) · Extra = mancuerna en superset con la
   leg extension (decisión de Manuel, 16/11).
 - **Ab Wheel:** llegar a 3×15 limpio antes de sumar dificultad (recorrido / pausa).
 - **Crunch:** Manuel se queda en 15 kg; 3×15 es la referencia.
@@ -99,9 +99,9 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | OHP (Barbell) | 05/12: 45 × 8/8/8 @ 7.5/8/**8.5** (igual que el 01/12) | 40 × 2×8 | 45 × 3×8 | consolidar → 3×6-8 → 47.5 | ≤8 | DELOAD · RPE 5-6 |
 | 🦵 Pierna (mar 08 = Leg Extension, ocupa el lugar del miércoles) | curl 05/12: 56 × 3×12 @ 7/7.5/**8.5** · ext 01/12: 91 × 3×13 @ 7.5/8/**8.5** | ext 84 × 2×12 | curl 56 × 3×12 · ext según el Extra del dom 06 | curl consolidar → 3×8-12 → 63 (?) · ext 3×12-15 | 8 | DELOAD · Martes = extensión |
 | Pendlay Row (Barbell) | 05/12: 70 × 3×9 @ 7.5/8/**8.5** | 62.5 × 2×8 | 70 × 3×9 | consolidar → 3×8-10 → 72.5 | ≤8 | DELOAD · RPE 5-6 |
-| Cable Lateral Raise (1 brazo) | 05/12: 7.5 × 3×11 @ 7.5/8/8.5 🚩 (polea de la entrada, no comparable) · 25/11: 10 × 3×13 @ 7.5/8.5/8.5 | 10 × 2×10 | 10 × 3×13 (máquina de siempre) | consolidar → 3×10-15 → siguiente placa | 8 (última 9) | DELOAD · máquina de 10 kg; si solo está la de la entrada, 7.5 lejos del fallo |
+| Cable Lateral Raise (1 brazo) | entrada 05/12: 7.5 × 3×11 @ 7.5/8/8.5 ✅ · de siempre 25/11: 10 × 3×13 @ 7.5/8.5/8.5 | de siempre 10 × 2×10 · entrada 7.5 × 2×8 | de siempre 10 × 3×13 · entrada 7.5 × 3×12 | consolidar → 3×10-15 → siguiente placa | 8 (última 9) | DELOAD · anotar qué polea usó |
 | Suitcase Carry | 05/12: 24 × 3×50" ✅ | 22 × 2×45" | **24 × 3×55"** | 3×45-60" → 26 kg (?) | — | DELOAD · cómodo |
-| Weighted Dips | 05/12: +15 / **0** / +15 × 11/11/11 @ 7.5/8/8.5 🚩 (2ª serie cargada con 0 kg, sin confirmar) | +10 × 2×8 | +15 × 3×11 (sin progresar hasta confirmar) | 3×8-12 → +20 | 7-8 (última 8.5) | DELOAD · RPE 5-6 |
+| Weighted Dips | 05/12: +15 × 3×11 @ 7.5/8/8.5 ✅ (la 2ª quedó en Hevy con 0 kg: mislog, confirmado) | +10 × 2×8 | **+15 × 3×12** | 3×8-12 → +20 | 7-8 (última 8.5) | DELOAD · RPE 5-6 |
 | Hanging Leg Raise | 05/12: 3×13 @ 8/8/**8.5** (3ª sesión igual) | BW × 2×9 | BW × 3×13 | consolidar → 3×10-15 | 7-8 | DELOAD · RPE 5-6 |
 
 ### Extra — próxima: dom 06/12 (semana 5, pico)
@@ -136,12 +136,9 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
   recién después del dom 06.
 - **Equipamiento a confirmar:** qué mancuerna sigue a la de 14 para el rear delt (¿15?) — el
   14 × 3×15 ya cerró el rango en cap el 02/12.
-- **Polea de lateral — decisión de Manuel:** dos B seguidos (01/12 y 05/12) en la polea de al lado de la
-  entrada porque la de siempre estaba ocupada ("uso la polea que puedo"): 7.5 × 3×10 → 7.5 × 3×11 @ 7.5/8/8.5.
-  No comparable con la máquina de 10 kg → el objetivo sigue en 10 × 3×13 en la de siempre. Si la de la entrada
-  va a ser la habitual, conviene definirlo y llevar la progresión ahí (7.5 × 3×12 sería el paso siguiente).
-- **Dips del 05/12:** la 2ª serie quedó en Hevy con 0 kg (1ª y 3ª con +15). ¿Mislog o la hizo sin lastre?
-  Hasta confirmar, post-deload queda +15 × 3×11 (si fue +15 en las tres, estaba en cap → 3×12).
+- **Polea de lateral — dos progresiones (confirmado por Manuel el 05/12):** la polea de la entrada es más dura
+  (7.5 ahí pesan más que los 10 de la de siempre) y usa la que esté libre. Cada polea lleva su objetivo:
+  de siempre 10 × 3×13 · entrada 7.5 × 3×12 (último: 7.5 × 3×11 @ 7.5/8/8.5 el 05/12). Anotar en Hevy cuál usó.
 - **OHP:** dos sesiones calcadas (01/12 y 05/12: 45 × 3×8 @ 7.5/8/8.5), la segunda con dos días de descanso.
   El salto a 47.5 no se concretó en el pico; se retoma 45 × 3×8 después del deload. Si se repite una tercera
   vez, aplicar la receta 1 (8/8/7) o revisar.

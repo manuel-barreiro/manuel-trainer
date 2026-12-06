@@ -34,9 +34,10 @@
 - **🚩 Cable Lateral 7.5 × 11/11/11 @ 7.5/8/8.5** — otra vez la polea de la entrada, no la máquina de 10 kg.
   Nota de Manuel: "uso la polea que puedo, aca de nuevo la de al lado de la entrada, con 7,5kg subi a 11
   reps". En esa polea sumó una rep en cap (01/12: 3×10 @ 8/8/8.5), pero no es comparable con lo pautado
-  (10 × 3×13) → el objetivo queda igual hasta que Manuel defina qué polea es la habitual.
+  (10 × 3×13) → Manuel confirmó que la de la entrada es más dura y que usa la que esté libre: progresiones separadas
+  (de siempre 10 × 3×13 · entrada 7.5 × 3×12).
 - **🚩 Dips +15 / 0 / +15 × 11/11/11 @ 7.5/8/8.5** — reps pautadas y RPE en cap, pero la 2ª serie figura con
-  0 kg de lastre (¿mislog?). **Sin confirmar** → el objetivo queda igual: +15 × 3×11.
+  0 kg de lastre (¿mislog?). **Confirmado por Manuel el 05/12: fueron las tres con +15 (mislog)** → en cap → +15 × 3×12.
 
 **Contexto:** sábado al mediodía, con jueves y viernes de descanso y sin fútbol. Aun descansado, la 3ª serie
 se fue a 8.5 en los tres lifts que sumaban o consolidaban: es el patrón del bloque, no fatiga del día.
