@@ -19,6 +19,32 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout B — Sábado 05/12/2026 (Meso 4, semana 5 — pico; corrido del vie 04, dos días de descanso)
+🔗 hevy.com/workout/1b2ea6a1-6ddc-4877-ba5e-a7b574331ab1
+
+**Lecturas (reps pautadas en todo; la 3ª serie a 8.5 en OHP, curl, row y HLR — solo el suitcase progresa):**
+- **✅ Suitcase 24 × 3×50"** — objetivo cumplido → 3×55".
+- **🔁 OHP 45 × 8/8/8 @ 7.5/8/8.5** — calcado del 01/12, esta vez con dos días de descanso: la 3ª sigue
+  fuera de cap → no sube a 47.5; consolidar 45 × 3×8 después del deload.
+- **🔁 Leg Curl 56 × 12/12/12 @ 7/7.5/8.5** — techo del rango (02/12: 3×11 @ 7.5/7.5/8), pero la 3ª medio
+  punto arriba del cap de pierna → consolidar 3×12 antes de pasar a 63.
+- **🔁 Row 70 × 9/9/9 @ 7.5/8/8.5** — sumó la rep (01/12: 3×8 @ 7.5/7.5/8) con la 3ª fuera de cap →
+  consolidar 3×9.
+- **🔁 HLR 13/13/13 @ 8/8/8.5** — tercera sesión igual (25/11 y 01/12) → repetir 3×13.
+- **🚩 Cable Lateral 7.5 × 11/11/11 @ 7.5/8/8.5** — otra vez la polea de la entrada, no la máquina de 10 kg.
+  Nota de Manuel: "uso la polea que puedo, aca de nuevo la de al lado de la entrada, con 7,5kg subi a 11
+  reps". En esa polea sumó una rep en cap (01/12: 3×10 @ 8/8/8.5), pero no es comparable con lo pautado
+  (10 × 3×13) → el objetivo queda igual hasta que Manuel defina qué polea es la habitual.
+- **🚩 Dips +15 / 0 / +15 × 11/11/11 @ 7.5/8/8.5** — reps pautadas y RPE en cap, pero la 2ª serie figura con
+  0 kg de lastre (¿mislog?). **Sin confirmar** → el objetivo queda igual: +15 × 3×11.
+
+**Contexto:** sábado al mediodía, con jueves y viernes de descanso y sin fútbol. Aun descansado, la 3ª serie
+se fue a 8.5 en los tres lifts que sumaban o consolidaban: es el patrón del bloque, no fatiga del día.
+Mañana dom 06 va el Extra (día seguido). Registrado por la tarea programada; como la próxima B es el
+mar 08/12, la rutina quedó cargada con el DELOAD (2 series, ~-10%, RPE 5-6; pierna = Leg Extension).
+
+---
+
 ## ✅ Workout A — Miércoles 02/12/2026 (Meso 4, semana 5 — pico; adelantado del vie 04, tercer día seguido)
 🔗 hevy.com/workout/f51b4228-904d-431c-bf1f-05c5b74019ae
 

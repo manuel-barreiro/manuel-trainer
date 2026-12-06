@@ -16,7 +16,7 @@
 | Seated Cable Row | stack en libras: 110 lb (49.9 kg) → 120 lb (54.4) → 130 lb (59.0) (?) | Hevy lo muestra en kg con decimales. |
 | Polea de tríceps **habitual** | 30 → 35 → 40 | Salta de a 5 en este tramo. Usar SIEMPRE esta. |
 | Polea de tríceps "pesada" (la otra) | 20 kg ahí > 30 kg en la habitual | No comparable. Si la usa, anotarlo en Hevy. |
-| Polea de lateral (Día B) | máquina A: 10 kg (la de siempre) · máquina B (la otra): más pesada — el 01/12 Manuel anotó que ahí 10 era "super pesado" y que 7.5 se siente más que los 10 de la habitual (?) | No comparables. Usar SIEMPRE la máquina de 10 kg; si usa la otra, anotarlo en Hevy. Siguiente placa (?) |
+| Polea de lateral (Día B) | máquina A: 10 kg (la de siempre) · máquina B (la otra): más pesada — el 01/12 Manuel anotó que ahí 10 era "super pesado" y que 7.5 se siente más que los 10 de la habitual (?) · el 05/12 volvió a usarla ("la de al lado de la entrada"): 7.5 × 3×11 | No comparables. Usar SIEMPRE la máquina de 10 kg; si usa la otra, anotarlo en Hevy. Siguiente placa (?) |
 | Barra de preacher | 29 → 31.5 → 34 → 36.5 (?) | Saltos de 2.5. |
 | Wrist curl | 15 → 17.5 → 18 | |
 | Crunch con disco | 10 · 12.5 · 15 · 17.5 | Manuel se queda en 15 por preferencia. |
