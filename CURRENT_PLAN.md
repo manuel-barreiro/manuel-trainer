@@ -89,7 +89,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Seated Cable Row (V) | 02/12: 54.4 (120 lb) × 3×12 @ 7.5/8/**8.5** | 49.9 (110 lb) × 2×12 | 54.4 × 3×12 | consolidar → 3×10-12 → 130 lb | 7-8 | DELOAD · 110 lb |
 | OH Single Carry | 02/12: 22 × 3×60" ✅ (con lo justo, sobre todo el izquierdo) | 20 × 2×50" | **24 × 3×50"** | 3×50-60" → +2 kg | — | DELOAD · cómodo |
 | Seated Incline Curl (DB) | 02/12: 14 × 3×11 @ 7.5/8/9 ✅ | 12 × 2×11 | 14 × 3×12 | 3×10-12 → siguiente mancuerna | 8 (última 9) | DELOAD · RPE 5-6 |
-| Rear Delt Reverse Fly (DB) | 02/12: 14 × 3×15 @ 7.5/8/8.5 ✅ (techo en cap) | 12 × 2×15 | 14 × 3×15 hasta confirmar la mancuerna que sigue (¿15?) | 3×10-15 → subir | 8 (última 9) | DELOAD · RPE 5-6 |
+| Rear Delt Reverse Fly (DB) | 02/12: 14 × 3×15 @ 7.5/8/8.5 ✅ (techo en cap) | 12 × 2×15 | **15 × 3×10** (la de 15 existe, confirmado el 06/12; piso del rango) | 3×10-15 → subir | 8 (última 9) | DELOAD · RPE 5-6 |
 | Ab Wheel | 02/12: 3×14 @ 7.5/8/**8.5** | BW × 2×10 | BW × 3×14 | consolidar → 3×12-15 → más dificultad | 7-8 | DELOAD · RPE 5-6 |
 
 ### Workout B — próxima: mar 08/12 (semana 6, DELOAD)
@@ -109,10 +109,10 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Pull-Up — SIEMPRE 1º (+2 aproximaciones) | 06/12: 6/6/6 @ 7.5/8/**8.5** | BW × 2×4 | BW × 6/6/6 (consolidar: cortar en 8) | 3×5-8 | ≤8 estricto | DELOAD · RPE 5-6 · aproximaciones igual |
 | Bench Press | 06/12: 72.5 × 3×8 @ 7.5/7.5/8 ✅ | 65 × 2×8 | **72.5 × 3×9** | 3×8-10 → 75 | ≤8 | DELOAD · RPE 5-6 |
 | 🦵 Pierna (dom 13 = Leg Extension, superset con lateral) | ext 06/12: 91 × 3×13 @ 7.5/8/**8.5** (igual que el 01/12) · curl 05/12: 56 × 3×12 @ 7/7.5/**8.5** | ext 84 × 2×12 | ext 91 × 3×13 (consolidar: las 3 a ≤8) | curl 3×8-12 · ext 3×12-15 | 8 | DELOAD · Domingo = extensión |
-| Lateral Raise (DB) | 06/12: **15** × 3×10 @ 7.5/8/8.5 🚩 (pautado 14 × 3×12; sin aclarar por qué 15) · 30/11: 12.5 × 3×15 | 12.5 × 2×12 | 14 × 3×12 (sin progresar hasta aclarar el 15) | 3×12-15 → siguiente mancuerna | 8 (última 9) | DELOAD · RPE 5-6 |
-| Preacher Curl (barra) | 06/12: hecho con **mancuerna** 17.5 × 10/8/8 @ 8/8.5/9 🚩 (otro ejercicio, no comparable) · 30/11: barra 34 × 3×10 @ 7.5/8/8.5 | barra 31.5 × 2×10 | barra 34 × 3×11 (sin progresar) | 3×10-12 → 36.5 (?) | 8 (última 9) | DELOAD · RPE 5-6 · barra |
+| Lateral Raise (DB) | 06/12: **15** × 3×10 @ 7.5/8/8.5 (la de 14 estaba ocupada, confirmado por Manuel; pautado 14 × 3×12) · 30/11: 12.5 × 3×15 | 12.5 × 2×12 | 14 × 3×12 · si la de 14 está ocupada: 15 × 3×10 | 3×12-15 → siguiente mancuerna | 8 (última 9) | DELOAD · RPE 5-6 |
+| Preacher Curl (barra) | 06/12: hecho con **mancuerna** 17.5 × 10/8/8 @ 8/8.5/9 (la barra estaba ocupada, confirmado por Manuel; no comparable) · 30/11: barra 34 × 3×10 @ 7.5/8/8.5 | barra 31.5 × 2×10 | barra 34 × 3×11 · si la barra está ocupada: mancuerna, anotarlo | 3×10-12 → 36.5 (?) | 8 (última 9) | DELOAD · RPE 5-6 · barra |
 | Overhead Triceps Ext (cable) | 06/12: 35 × 3×12 @ 7.5/8/8.5 ✅ (techo en cap) | 30 × 2×10 | **40 × 3×10** (sube de placa, piso del rango) | 3×10-12 → siguiente placa (?) | 8 (última 9) | DELOAD · polea habitual |
-| Wrist Curl | 06/12: **no lo hizo** 🚩 · 30/11: 20 × 3×10 @ 7/8/8.5 🚩 (peso sin confirmar) · 22/11: 18 × 3×13 | 15 × 2×12 | 18 × 3×14 | 3×12-15 | 8 (última 9) | DELOAD · RPE 5-6 |
+| Wrist Curl | 06/12: no lo hizo (falta de tiempo, confirmado) · 30/11: 20 × 3×10 @ 7/8/8.5 🚩 (peso sin confirmar) · 22/11: 18 × 3×13 | 15 × 2×12 | 18 × 3×14 | 3×12-15 | 8 (última 9) | DELOAD · RPE 5-6 |
 | Crunch (Weighted) | 06/12: 15 × 3×15 @ 7/7.5/8 ✅ | 12.5 × 2×15 | 15 × 3×15 | referencia fija | 7-8 | DELOAD · RPE 5-6 |
 | Oblique Crunch | 06/12: 3×15 @ 7/7/7.5 ✅ | BW × 2×10 | BW × 3×15 | — | 7-8 | DELOAD · RPE 5-6 |
 
@@ -132,14 +132,9 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 - **Equipamiento a confirmar:** qué mancuerna de carry sigue a la de 24 kg.
 - **Deload cargado:** A, B y Extra ya tienen en Hevy el deload de la semana 6. Si Manuel quiere
   estirarlo o cambiar algún peso, avisar y se reescriben.
-- **A confirmar con Manuel (Extra del 06/12):** (1) Lateral DB: hizo 15 × 3×10 con 14 × 3×12 pautado — ¿no
-  había 14, o eligió 15? Si la de 15 existe, sirve también para el rear delt (que ya cerró 14 × 3×15). Hasta
-  aclarar: 14 × 3×12. (2) Preacher: lo hizo con mancuerna (17.5 × 10/8/8) en vez de la barra — ¿barra ocupada o
-  quiere cambiar la variante? Si es cambio, es rotación → se decide en el cierre del bloque. Hasta aclarar:
-  barra 34 × 3×11. (3) Wrist Curl: no lo hizo (segunda sesión sin dato limpio: el 30/11 fueron los 20 kg sin
-  confirmar) — ¿falta de tiempo o lo quiere sacar? Sacarlo es decisión de diseño → cierre del bloque.
-- **Equipamiento a confirmar:** qué mancuerna sigue a la de 14 para el rear delt (¿15?) — el
-  14 × 3×15 ya cerró el rango en cap el 02/12.
+- **Respuestas de Manuel sobre el Extra del 06/12:** la mancuerna de 14 y la barra de preacher estaban ocupadas
+  (sustituciones puntuales, no cambian el plan) · el wrist curl lo salteó por tiempo. La mancuerna de 15 existe →
+  el rear delt sube a 15 × 3×10 después del deload.
 - **Polea de lateral — dos progresiones (confirmado por Manuel el 05/12):** la polea de la entrada es más dura
   (7.5 ahí pesan más que los 10 de la de siempre) y usa la que esté libre. Cada polea lleva su objetivo:
   de siempre 10 × 3×13 · entrada 7.5 × 3×12 (último: 7.5 × 3×11 @ 7.5/8/8.5 el 05/12). Anotar en Hevy cuál usó.

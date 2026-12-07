@@ -40,6 +40,10 @@
 - **🚩 Wrist Curl: no lo hizo.** Objetivo igual: 18 × 3×14 (y sigue sin confirmar el 20 × 3×10 del 30/11).
 - Resto en objetivo: Crunch 15 × 3×15 @ 7/7.5/8 · Oblique 3×15 @ 7/7/7.5.
 
+**Aclarado por Manuel el 06/12:** la mancuerna de 14 y la barra de preacher estaban ocupadas (sustituciones
+puntuales; objetivos sin cambio) y el wrist curl lo salteó por tiempo. La de 15 existe → rear delt del A sube
+a 15 × 3×10 después del deload.
+
 **Contexto:** domingo a la tarde, día seguido al B del sábado y sin fútbol. Cierra la semana 5 (pico): de los
 saltos pendientes del bloque se concretaron bench → 72.5 y tríceps → 40; el OHP → 47.5 quedó para después del
 deload. Registrado por la tarea programada; como el próximo Extra es el dom 13/12, la rutina quedó cargada

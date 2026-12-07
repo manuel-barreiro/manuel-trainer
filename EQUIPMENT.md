@@ -7,7 +7,7 @@
 | Equipo | Pesos / saltos conocidos | Notas |
 |---|---|---|
 | Barra olímpica (bench, OHP, Pendlay row) | de a 2.5 kg | 45 → 47.5 · 67.5 → 70 → 72.5 · 70 → 72.5 → 75 |
-| Mancuernas livianas | 10 · 12 · 12.5 · 14 · 15 (?) | Lateral: 12.5 → 14. Curl y rear delt: 12 → 14. |
+| Mancuernas livianas | 10 · 12 · 12.5 · 14 · 15 | Lateral: 12.5 → 14 (15 si la de 14 está ocupada). Curl y rear delt: 12 → 14 → 15. La de 15 confirmada el 06/12. |
 | Mancuernas pesadas (incline) | 20 · 22 · 24 · 25 · 30 | **No hay nada entre 25 y 30** → al saltar, reiniciar la doble progresión desde el piso. |
 | Mancuernas de carries | 20 · 22 · 24 | +2 kg por salto. |
 | Lastre de dips | discos de 5: +10 → +15 → +20 | **No hay disco de 2.5** (+12.5 no existe). |
