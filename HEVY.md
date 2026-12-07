@@ -41,6 +41,7 @@ Folder "Abril 2026": `folder_id` **2646352** (A, B y Extra viven ahí).
 | Seated Palms Up Wrist Curl | `1006DF48` | peso × reps |
 | Crunch (Weighted) | `D928C232` | peso × reps |
 | Oblique Crunch | `DBE341AA` | BW reps |
+| Preacher Curl (Dumbbell) *(usado el 06/12 en lugar de la barra)* | `FAB6EB2F` | peso × reps |
 | Dumbbell Row *(sustituto del cable row, usado el 18/11)* | `F1E57334` | peso × reps |
 | Face Pull *(candidato de rotación)* | `BE640BA0` | peso × reps |
 

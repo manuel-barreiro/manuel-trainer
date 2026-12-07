@@ -19,6 +19,34 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Extra — Domingo 06/12/2026 (Meso 4, semana 5 — pico; día seguido al B del sáb 05)
+🔗 hevy.com/workout/82fccb8f-63fb-4535-ab24-c3c8be3fbca2
+
+**Lecturas (4 de 9 en objetivo — el bench confirma el rebote y el tríceps sube de placa; tres flags de datos):**
+- **✅ Bench 72.5 × 8/8/8 @ 7.5/7.5/8** — el peso de cierre del Meso 3 entró en cap en el piso del rango
+  (30/11: 70 × 3×10 @ 7.5/7.5/8) → 72.5 × 3×9.
+- **✅ OH Triceps 35 × 12/12/12 @ 7.5/8/8.5** — techo del rango con la última en cap (30/11: última a 10)
+  → **40 × 3×10** (siguiente placa de la polea habitual, piso del rango).
+- **🔁 Pull-Up 6/6/6 @ 7.5/8/8.5** — sumó la rep de la 3ª (30/11: 6/6/5 @ 7.5/8/8) pero medio punto arriba
+  del cap estricto → consolidar 6/6/6 cortando en 8.
+- **🔁 Leg Ext 91 × 13/13/13 @ 7.5/8/8.5** — calcado del 01/12, la 3ª medio punto arriba del cap de pierna
+  → repetir 3×13.
+- **🚩 Lateral DB 15 × 10/10/10 @ 7.5/8/8.5** — pautado 14 × 3×12. Usó 15 kg (figuran como "(?)" en
+  `EQUIPMENT.md`) y quedó dos reps debajo del piso del rango. Sin nota de Manuel: no se sabe si no había 14
+  o si eligió 15 → objetivo sin progresar: 14 × 3×12.
+- **🚩 Preacher con MANCUERNA 17.5 × 10/8/8 @ 8/8.5/9** — pautado barra 34 × 3×11. Otro ejercicio (Preacher
+  Curl (Dumbbell), `FAB6EB2F`), no comparable; las reps cayeron de 10 a 8 → objetivo sin progresar: barra
+  34 × 3×11. Además lo hizo después del tríceps (en la rutina va antes).
+- **🚩 Wrist Curl: no lo hizo.** Objetivo igual: 18 × 3×14 (y sigue sin confirmar el 20 × 3×10 del 30/11).
+- Resto en objetivo: Crunch 15 × 3×15 @ 7/7.5/8 · Oblique 3×15 @ 7/7/7.5.
+
+**Contexto:** domingo a la tarde, día seguido al B del sábado y sin fútbol. Cierra la semana 5 (pico): de los
+saltos pendientes del bloque se concretaron bench → 72.5 y tríceps → 40; el OHP → 47.5 quedó para después del
+deload. Registrado por la tarea programada; como el próximo Extra es el dom 13/12, la rutina quedó cargada
+con el DELOAD (2 series, ~-10%, RPE 5-6; pierna = Leg Extension).
+
+---
+
 ## ✅ Workout B — Sábado 05/12/2026 (Meso 4, semana 5 — pico; corrido del vie 04, dos días de descanso)
 🔗 hevy.com/workout/1b2ea6a1-6ddc-4877-ba5e-a7b574331ab1
 
