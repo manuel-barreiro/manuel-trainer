@@ -19,6 +19,24 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout A — Lunes 07/12/2026 (Meso 4, semana 6 — DELOAD; tercer día seguido tras B sáb 05 y Extra dom 06)
+🔗 hevy.com/workout/e2a90fd7-747b-4aa4-af99-9a258fa3e8d4
+
+**Lecturas (8 de 8 como estaba pautado — deload cumplido, sin cambios de objetivo):**
+- Todo en 2 series, con los pesos y reps del deload: Incline 25 × 8/8 @ 6/6 · Chin-Up 5/5 @ 6/7 ·
+  Leg Curl 49 × 11/11 @ 6/7 · Cable Row 110 lb × 12/12 @ 6/7 · OH Carry 20 × 2×50" · Incline Curl
+  12 × 11/11 @ 6/6 · Rear Delt 12 × 15/15 @ 6/6 · Ab Wheel 10/10 @ 6/6.
+- La 2ª serie del superset chin-up + leg curl y la del cable row marcaron 7 (un punto arriba del 5-6):
+  sin consecuencia, pero es el techo de lo que corresponde en deload.
+- Los objetivos post-deload quedan igual (incline 30 × 3×8 · chin-up 8/8/7 · curl 56 × 3×12 · row 120 lb ×
+  3×12 · OH carry 24 × 3×50" · incline curl 14 × 3×12 · rear delt 15 × 3×10 · ab wheel 3×14).
+
+**Contexto:** lunes feriado a la tarde, tercer día seguido de gym (sáb B · dom Extra · lun A) y sin fútbol.
+Registrado por la tarea programada. El próximo A es el vie 11/12, todavía en deload: la rutina queda con el
+mismo deload (pierna = Leg Curl).
+
+---
+
 ## ✅ Extra — Domingo 06/12/2026 (Meso 4, semana 5 — pico; día seguido al B del sáb 05)
 🔗 hevy.com/workout/82fccb8f-63fb-4535-ab24-c3c8be3fbca2
 

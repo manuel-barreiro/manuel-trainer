@@ -7,7 +7,7 @@
 
 ## Estado
 - **MESOCICLO 4 — lun 02/11 → dom 13/12/2026** (6 semanas; la 6ª = deload).
-- **AHORA: semana 5 cerrada el dom 06/12 (pico) → desde el lun 07/12, semana 6 = DELOAD.** Semana 5 rearmada el 30/11 y vuelta a mover
+- **AHORA: semana 6 = DELOAD (lun 07/12 → dom 13/12). A del lun 07 ✅.** Semana 5 (pico) cerrada el dom 06/12. Semana 5 rearmada el 30/11 y vuelta a mover
   por Manuel: hizo **Extra lun 30 · B mar 01 · A mié 02** (tres días seguidos; el A estaba
   pautado para el vie 04). Pedido de Manuel el 03/12: la semana es BAB (alterna con la 4, que fue
   ABA). El B del vie 04 no se hizo → Manuel lo corre al **sáb 05** y hace el **Extra el dom 06**
@@ -15,8 +15,9 @@
 - **Semana 6 (deload) reordenada por Manuel el 05/12:** oficina mié 09 y jue 10, feriado lun 07 y
   mar 08 → **A lun 07 · B mar 08 · A vie 11 · Extra dom 13**. Con el fin de semana quedan 4 días
   seguidos (sáb B · dom Extra · lun A · mar B); los dos últimos son deload a RPE 5-6.
-- **Última sesión registrada:** Workout Extra, dom 06/12 (`82fccb8f-63fb-4535-ab24-c3c8be3fbca2`).
-- **Rutinas de Hevy sincronizadas con este plan:** 06/12/2026 (A, B y Extra con el DELOAD de la semana 6; B con
+- **Última sesión registrada:** Workout A, lun 07/12 (`e2a90fd7-747b-4aa4-af99-9a258fa3e8d4`) — deload cumplido tal cual, sin cambios de objetivo.
+- **Rutinas de Hevy sincronizadas con este plan:** 07/12/2026 (A, B y Extra con el DELOAD de la semana 6; A con
+  pierna = Leg Curl para el vie 11; B con
   pierna = Leg Extension para el mar 08; Extra con pierna = Leg Extension para el dom 13).
 - **⚽ SIN FÚTBOL todo diciembre (dicho por Manuel el 30/11); vuelve probablemente a mediados
   de enero.** Mientras dure: no hay "víspera de partido" ni "piernas cargadas del partido" (el
@@ -36,7 +37,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | 3 | 16/11 → 22/11 | B ✅ · A ✅ · B ✅ · Extra ✅ |
 | **4** | 23/11 → 29/11 | A ✅ (lun 23) · B ✅ (mié 25) · A ✅ (vie 27) · ~~Extra (dom 29)~~ ❌ cansancio → pasa al lun 30 |
 | **5** | 30/11 → 06/12 | Extra ✅ (lun 30) · B ✅ (mar 01) · A ✅ (mié 02) · B ✅ (sáb 05, corrido del vie 04) · Extra ✅ (dom 06) — **pico** (BAB + Extra del dom 29 corrido) |
-| 6 | 07/12 → 13/12 | A (lun 07) · B (mar 08) · A (vie 11) · Extra (dom 13) — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
+| **6** | 07/12 → 13/12 | A ✅ (lun 07) · B (mar 08) · A (vie 11) · Extra (dom 13) — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
 
 ## Reglas del bloque (además de la skill)
 - **🦵 Pierna por DÍA DE SEMANA, no por rutina:** Lun y Vie = **Leg Curl** · Mié y Dom =
@@ -80,12 +81,12 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 > (2 series, ~-10% a un peso que exista, RPE 5-6; BW = menos reps) y la columna "Post-deload"
 > guarda el objetivo de progresión que quedó pendiente para retomar después.
 
-### Workout A — próxima: lun 07/12 (semana 6, DELOAD) · después vie 11/12 (DELOAD)
+### Workout A — próxima: vie 11/12 (semana 6, DELOAD) · deload del lun 07/12 ✅ hecho tal cual (2 series, RPE 6-7)
 | Ejercicio | Último | Próximo objetivo (DELOAD) | Post-deload | Rango → siguiente paso | Cap | Consigna |
 |---|---|---|---|---|---|---|
 | Incline DB Press | 02/12: 30 × 8/8/8 @ 7.5/8/**8.5** | 25 × 2×8 | 30 × 3×8 | consolidar → 3×6-12 → sumar reps | ≤8 | DELOAD · RPE 5-6 (no hay nada entre 25 y 30) |
 | Chin-Up (+2 aproximaciones) | 02/12: 8/7/7 @ 7.5/7.5/8 ✅ | BW × 2×5 | BW × 8/8/7 | 3×6-8 → 3×8 limpio | ≤8 estricto | DELOAD · RPE 5-6 |
-| 🦵 Pierna (lun y vie = Leg Curl) | curl 05/12: 56 × 3×12 @ 7/7.5/**8.5** · ext 06/12: 91 × 3×13 @ 7.5/8/**8.5** | curl 49 × 2×11 | curl 56 × 3×12 (consolidar: las 3 a ≤8) | curl 3×8-12 → 63 (?) · ext 3×12-15 | 8 | DELOAD · Lunes = curl |
+| 🦵 Pierna (lun y vie = Leg Curl) | curl 05/12: 56 × 3×12 @ 7/7.5/**8.5** · ext 06/12: 91 × 3×13 @ 7.5/8/**8.5** | curl 49 × 2×11 | curl 56 × 3×12 (consolidar: las 3 a ≤8) | curl 3×8-12 → 63 (?) · ext 3×12-15 | 8 | DELOAD · Viernes = curl |
 | Seated Cable Row (V) | 02/12: 54.4 (120 lb) × 3×12 @ 7.5/8/**8.5** | 49.9 (110 lb) × 2×12 | 54.4 × 3×12 | consolidar → 3×10-12 → 130 lb | 7-8 | DELOAD · 110 lb |
 | OH Single Carry | 02/12: 22 × 3×60" ✅ (con lo justo, sobre todo el izquierdo) | 20 × 2×50" | **24 × 3×50"** | 3×50-60" → +2 kg | — | DELOAD · cómodo |
 | Seated Incline Curl (DB) | 02/12: 14 × 3×11 @ 7.5/8/9 ✅ | 12 × 2×11 | 14 × 3×12 | 3×10-12 → siguiente mancuerna | 8 (última 9) | DELOAD · RPE 5-6 |
