@@ -19,6 +19,28 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout B — Martes 08/12/2026 (Meso 4, semana 6 — DELOAD; cuarto día seguido tras B sáb 05, Extra dom 06 y A lun 07)
+🔗 hevy.com/workout/f2552c32-87bb-4964-8ae7-a56ff1519995
+
+**Lecturas (7 de 7 como estaba pautado — deload cumplido, sin cambios de objetivo):**
+- Todo en 2 series, con los pesos y reps del deload: OHP 40 × 8/8 @ 6/7 · Row 62.5 × 8/8 @ 6/6 ·
+  Leg Ext 84 × 12/12 @ 6/7 · Cable Lateral (polea de la entrada) 7.5 × 8/8 @ 7/7 · Suitcase 22 × 2×45" ·
+  Dips +10 × 8/8 @ 6/7 · HLR 9/9 @ 7/7.
+- Lateral: nota de Manuel "use la mas dura la otra estaba ocupada" → polea de la entrada, con lo pautado
+  para esa polea (7.5 × 2×8). Las dos progresiones siguen separadas.
+- Lateral y HLR quedaron las dos series en 7, y la 2ª de OHP, leg ext y dips también: un punto arriba del
+  5-6 del deload. Sin consecuencia, pero es el techo; con cuatro días seguidos de gym era esperable.
+- Hizo el row antes que la extensión dentro del superset (en la rutina la pierna va primero): sin efecto.
+- Los objetivos post-deload quedan igual (OHP 45 × 3×8 · ext 91 × 3×13 / curl 56 × 3×12 · row 70 × 3×9 ·
+  lateral 10 × 3×13 o 7.5 × 3×12 según polea · suitcase 24 × 3×55" · dips +15 × 3×12 · HLR 3×13).
+
+**Contexto:** martes feriado a la tarde, cuarto día seguido de gym (sáb B · dom Extra · lun A · mar B), sin
+fútbol. Registrado por la tarea programada. No queda otro B en la semana 6: la rutina quedó cargada con los
+objetivos POST-DELOAD (3 series; pierna = Leg Extension, suponiendo B el mié 16/12 según el patrón de semana
+impar). El Meso 5 todavía no está armado: fecha, pierna del día y rotación de accesorios quedan a confirmar.
+
+---
+
 ## ✅ Workout A — Lunes 07/12/2026 (Meso 4, semana 6 — DELOAD; tercer día seguido tras B sáb 05 y Extra dom 06)
 🔗 hevy.com/workout/e2a90fd7-747b-4aa4-af99-9a258fa3e8d4
 
