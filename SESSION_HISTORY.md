@@ -19,6 +19,28 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout A — Viernes 11/12/2026 (Meso 4, semana 6 — DELOAD; dos días de descanso tras el B del mar 08)
+🔗 hevy.com/workout/888f19d7-bc42-41cf-a1e6-a65ac892fd37
+
+**Lecturas (5 de 8 calcados del deload; 3 con otro peso — sin cambios de objetivo):**
+- Como estaba pautado, en 2 series: Incline 25 × 8/8 @ 6/6 · Chin-Up 5/5 @ 6/6 · Leg Curl 49 × 11/11 @ 6/6 ·
+  OH Carry 20 × 2×50" · Ab Wheel 10/10 @ 6/6. Chin-up, leg curl y la 2ª serie en general bajaron de 7 a 6
+  respecto del lun 07: con dos días de descanso el deload salió más limpio.
+- **🚩 Cable Row 47.6 kg (105 lb) × 12/12 @ 6/6** — pautado 110 lb (49.9 kg; el 07/12 figuró 50). 105 lb no
+  está en `EQUIPMENT.md` (stack 110 → 120): ¿otra máquina, pin intermedio o mislog? Sin nota de Manuel.
+  Objetivo post-deload sin cambio: 120 lb × 3×12.
+- **🚩 Incline Curl 12.5 × 11/11 @ 7/7** — pautado 12 × 2×11. Usó la de 12.5 y quedó un punto arriba del 5-6
+  del deload. Sin nota (¿la de 12 ocupada?). Objetivo post-deload sin cambio: 14 × 3×12.
+- **🚩 Rear Delt 12.5 × 14/14 @ 6/6** — pautado 12 × 2×15. Misma mancuerna de 12.5, una rep menos. Objetivo
+  post-deload sin cambio: 15 × 3×10.
+
+**Contexto:** viernes a la tarde, con miércoles y jueves de descanso (oficina) y sin fútbol. Registrado por la
+tarea programada. No queda otro A en la semana 6: la rutina quedó cargada con los objetivos POST-DELOAD
+(3 series; pierna = Leg Curl, suponiendo A el lun 14/12 según el patrón de semana impar). El Meso 5 todavía no
+está armado: fecha, pierna del día y rotación de accesorios quedan a confirmar.
+
+---
+
 ## ✅ Workout B — Martes 08/12/2026 (Meso 4, semana 6 — DELOAD; cuarto día seguido tras B sáb 05, Extra dom 06 y A lun 07)
 🔗 hevy.com/workout/f2552c32-87bb-4964-8ae7-a56ff1519995
 
