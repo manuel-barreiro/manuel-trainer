@@ -118,6 +118,31 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Crunch (Weighted) | 06/12: 15 × 3×15 @ 7/7.5/8 ✅ | 12.5 × 2×15 | 15 × 3×15 | referencia fija | 7-8 | DELOAD · RPE 5-6 |
 | Oblique Crunch | 06/12: 3×15 @ 7/7/7.5 ✅ | BW × 2×10 | BW × 3×15 | — | 7-8 | DELOAD · RPE 5-6 |
 
+## Cardio — Meso 5, mar y jue mientras no haya fútbol (propuesta del coach 13/12, a confirmar por Manuel)
+Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica para el fútbol 7) ·
+**jueves = caminata inclinada** (gasto extra de baja fatiga). ~65 min por semana en total.
+
+| Semana | Martes — intervalos corriendo (cinta al 1% o cancha) | Jueves |
+|---|---|---|
+| 1 (15 y 17/12) | 4×3' fuerte / 3' caminando | Caminata inclinada 25-30' (8-10%, ~5 km/h) |
+| 2 (22 y 24/12) | 4×4' / 3' trote suave o caminar | Caminata inclinada 30' (10-12%) |
+| 3 (29 y 31/12) | 4×4' / 3' | Caminata inclinada 30-35' |
+| 4 (05 y 07/01) | 4×4' / 3' | Piques en cancha o plaza: 2 × (6 × 30 m), 25" entre piques, 4' entre series |
+| 5 (12 y 14/01) | 4×4' / 3' | Piques: 3 × (6 × 30 m) |
+
+- **Intensidad del intervalo:** 90-95% de la FC máx (~175-185 lpm con 195 estimada; la fórmula erra ±10).
+  Referencia práctica: no podés decir más de 2-3 palabras. Los 4 intervalos al mismo ritmo.
+- **Entrada en calor:** 8-10' de trote suave + 3 aceleraciones progresivas. Siempre, y más antes de piques.
+- **Caminata:** zona 2 (podés hablar en oraciones enteras), sin agarrarte de la baranda. Si molestan
+  gemelos o Aquiles, bajar la inclinación antes que el tiempo.
+- **Piques desde enero:** un mes sin picar y volver directo a un partido es riesgo para el isquio.
+- **Gym no cambia:** si el miércoles las piernas están cargadas, la Leg Extension va con 2 series (cap 8).
+- **Fiestas (24 y 31/12):** si una sesión se cae, no se recupera.
+- **Sin confirmar:** que el gym tenga cinta con 10-12% de inclinación (`EQUIPMENT.md` no lista cardio).
+- Evidencia: Helgerud 2001 (4×4, 2×/sem, 8 sem: VO2max 58→64, más piques por partido) · Thurlow 2024
+  (repeated-sprint training: VO2max y caída entre piques mejoran) · Schumann 2022 (el cardio no frena la
+  hipertrofia) · IJES 2025 (12-3-30: más % de grasa pero menos kcal/min que correr).
+
 ## Pendientes
 - **Del Meso 3 (objetivos del bloque):** bench → 75 · incline 30 → 3×12 · chin-up 3×8 limpio ·
   OHP 3×8 @ 47.5 · row → 72.5.
