@@ -144,6 +144,11 @@ Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica pa
 - **Piques desde enero:** un mes sin picar y volver directo a un partido es riesgo para el isquio.
 - **Gym no cambia:** si el miércoles las piernas están cargadas, la Leg Extension va con 2 series (cap 8).
 - **Fiestas (24 y 31/12):** si una sesión se cae, no se recupera.
+- **Abs del jueves (opcional, pedido de Manuel 13/12; solo semanas 1-3, cuando va al gym a caminar):**
+  después de la caminata, Pallof Press 2×10-12 por lado + Crunch con disco 15 × 2×15, todo a RPE 7.
+  No lleva progresión. No se hacen Ab Wheel ni Hanging Leg Raise el jueves: son los que progresan el viernes.
+  Si el viernes el RPE de Ab Wheel o Leg Raise sube respecto de la sesión anterior, se sacan los abs del jueves.
+  Contexto: el plan ya tiene 15 series directas de abs por semana + 9 de carries.
 - **Sin confirmar:** que el gym tenga cinta con 10-12% de inclinación (`EQUIPMENT.md` no lista cardio).
 - Evidencia: Helgerud 2001 (4×4, 2×/sem, 8 sem: VO2max 58→64, más piques por partido) · Thurlow 2024
   (repeated-sprint training: VO2max y caída entre piques mejoran) · Schumann 2022 (el cardio no frena la
