@@ -124,14 +124,20 @@ Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica pa
 
 | Semana | Martes — intervalos corriendo (cinta al 1% o cancha) | Jueves |
 |---|---|---|
-| 1 (15 y 17/12) | 4×3' fuerte / 3' caminando | Caminata inclinada 25-30' (8-10%, ~5 km/h) |
-| 2 (22 y 24/12) | 4×4' / 3' trote suave o caminar | Caminata inclinada 30' (10-12%) |
-| 3 (29 y 31/12) | 4×4' / 3' | Caminata inclinada 30-35' |
-| 4 (05 y 07/01) | 4×4' / 3' | Piques en cancha o plaza: 2 × (6 × 30 m), 25" entre piques, 4' entre series |
-| 5 (12 y 14/01) | 4×4' / 3' | Piques: 3 × (6 × 30 m) |
+| 1 (15 y 17/12) | 6×1' fuerte / 2' caminando | Caminata inclinada 25-30' (8-10%, ~5 km/h) |
+| 2 (22 y 24/12) | 5×2' / 2' caminando | Caminata inclinada 30' (10-12%) |
+| 3 (29 y 31/12) | 4×3' / 3' caminando | Caminata inclinada 30-35' |
+| 4 (05 y 07/01) | 4×3' / 3' (4×4' si la semana 3 salió pareja) | Piques en cancha o plaza: 2 × (6 × 30 m), 25" entre piques, 4' entre series |
+| 5 (12 y 14/01) | 4×4' / 3' trote suave o caminar | Piques: 3 × (6 × 30 m) |
 
-- **Intensidad del intervalo:** 90-95% de la FC máx (~175-185 lpm con 195 estimada; la fórmula erra ±10).
-  Referencia práctica: no podés decir más de 2-3 palabras. Los 4 intervalos al mismo ritmo.
+- **Intensidad del intervalo: fuerte y parejo, NO a full** (8 de 10; un pique a full dura 10-15").
+  Referencia: no podés decir más de 2-3 palabras, pero al terminar podrías seguir 30" más. Todos los
+  intervalos al mismo ritmo: si el último sale más lento que el primero, el ritmo era demasiado alto.
+  FC 90-95% de la máx (~175-185 lpm con 195 estimada, ±10) solo vale en intervalos de 3-4'; en los de 1-2'
+  el pulso no llega a subir, guiarse por el habla.
+- **Progresión por rendimiento (ajuste 13/12: Manuel avisó que se ahoga mucho y duda de aguantar 3'):**
+  se pasa al escalón siguiente solo si salieron todos los intervalos al mismo ritmo. Si no, se repite
+  la semana. Llegar a 4×3' a mediados de enero también sirve; el 4×4' es el techo, no la obligación.
 - **Entrada en calor:** 8-10' de trote suave + 3 aceleraciones progresivas. Siempre, y más antes de piques.
 - **Caminata:** zona 2 (podés hablar en oraciones enteras), sin agarrarte de la baranda. Si molestan
   gemelos o Aquiles, bajar la inclinación antes que el tiempo.
