@@ -7,7 +7,7 @@
 
 ## Estado
 - **MESOCICLO 4 — lun 02/11 → dom 13/12/2026** (6 semanas; la 6ª = deload).
-- **AHORA: semana 6 = DELOAD (lun 07/12 → dom 13/12). A del lun 07 ✅ · B del mar 08 ✅ · A del vie 11 ✅ · falta el Extra del dom 13.** Semana 5 (pico) cerrada el dom 06/12. Semana 5 rearmada el 30/11 y vuelta a mover
+- **AHORA: semana 6 = DELOAD (lun 07/12 → dom 13/12) COMPLETA: A del lun 07 ✅ · B del mar 08 ✅ · A del vie 11 ✅ · Extra del dom 13 ✅. El Meso 4 terminó sus sesiones; desde el lun 14/12 toca el Meso 5, que NO está armado (cierre de bloque, rotación y días: decisión de Manuel, ver Pendientes). Mientras tanto las tres rutinas quedan con los objetivos post-deload.** Semana 5 (pico) cerrada el dom 06/12. Semana 5 rearmada el 30/11 y vuelta a mover
   por Manuel: hizo **Extra lun 30 · B mar 01 · A mié 02** (tres días seguidos; el A estaba
   pautado para el vie 04). Pedido de Manuel el 03/12: la semana es BAB (alterna con la 4, que fue
   ABA). El B del vie 04 no se hizo → Manuel lo corre al **sáb 05** y hace el **Extra el dom 06**
@@ -15,10 +15,10 @@
 - **Semana 6 (deload) reordenada por Manuel el 05/12:** oficina mié 09 y jue 10, feriado lun 07 y
   mar 08 → **A lun 07 · B mar 08 · A vie 11 · Extra dom 13**. Con el fin de semana quedan 4 días
   seguidos (sáb B · dom Extra · lun A · mar B); los dos últimos son deload a RPE 5-6.
-- **Última sesión registrada:** Workout A, vie 11/12 (`888f19d7-bc42-41cf-a1e6-a65ac892fd37`) — deload cumplido (cable row, incline curl y rear delt con otro peso, a confirmar), sin cambios de objetivo.
-- **Rutinas de Hevy sincronizadas con este plan:** 11/12/2026 (Extra con el DELOAD de la semana 6, pierna = Leg
-  Extension para el dom 13 · **A y B ya con los objetivos POST-DELOAD** (3 series): A con pierna = Leg Curl
-  suponiendo A el lun 14/12, B con pierna = Leg Extension suponiendo B el mié 16/12 — a confirmar al armar el Meso 5).
+- **Última sesión registrada:** Workout Extra, dom 13/12 (`153d04f3-2169-464a-8c1e-9429d22f68c5`) — deload cumplido en 6 de 9 (bench con 10 reps en la 1ª serie; crunch y oblicuos hechos completos, 3 series), sin cambios de objetivo.
+- **Rutinas de Hevy sincronizadas con este plan:** 13/12/2026 (**A, B y Extra con los objetivos POST-DELOAD**, 3 series: A con pierna = Leg Curl
+  suponiendo A el lun 14/12, B con pierna = Leg Extension suponiendo B el mié 16/12, Extra con pierna = Leg Extension
+  suponiendo Extra el dom 20/12 — a confirmar al armar el Meso 5).
 - **⚽ SIN FÚTBOL todo diciembre (dicho por Manuel el 30/11); vuelve probablemente a mediados
   de enero.** Mientras dure: no hay "víspera de partido" ni "piernas cargadas del partido" (el
   cap de pierna sigue en 8), los martes, jueves y sábados quedan libres, y la fatiga total
@@ -37,7 +37,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | 3 | 16/11 → 22/11 | B ✅ · A ✅ · B ✅ · Extra ✅ |
 | **4** | 23/11 → 29/11 | A ✅ (lun 23) · B ✅ (mié 25) · A ✅ (vie 27) · ~~Extra (dom 29)~~ ❌ cansancio → pasa al lun 30 |
 | **5** | 30/11 → 06/12 | Extra ✅ (lun 30) · B ✅ (mar 01) · A ✅ (mié 02) · B ✅ (sáb 05, corrido del vie 04) · Extra ✅ (dom 06) — **pico** (BAB + Extra del dom 29 corrido) |
-| **6** | 07/12 → 13/12 | A ✅ (lun 07) · B ✅ (mar 08) · A ✅ (vie 11) · Extra (dom 13) — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
+| **6** | 07/12 → 13/12 | A ✅ (lun 07) · B ✅ (mar 08) · A ✅ (vie 11) · Extra ✅ (dom 13) — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
 
 ## Reglas del bloque (además de la skill)
 - **🦵 Pierna por DÍA DE SEMANA, no por rutina:** Lun y Vie = **Leg Curl** · Mié y Dom =
@@ -78,9 +78,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 > nota del ejercicio en la app (allá puede ser más larga; todo ejercicio lleva nota). Doble progresión dentro del rango; subir peso cuando las 3
 > series tocan el techo con todas en cap.
 > **A y B ya hicieron su deload (A 07/12 y 11/12 · B 08/12):** su "Próximo objetivo" es el post-deload (3 series), que es lo cargado en Hevy.
-> **Extra sigue en DELOAD (semana 6):** su "Próximo objetivo" es el deload cargado en Hevy
-> (2 series, ~-10% a un peso que exista, RPE 5-6; BW = menos reps) y la columna "Post-deload"
-> guarda el objetivo de progresión que quedó pendiente para retomar después.
+> **Extra hizo su deload el dom 13/12:** su "Próximo objetivo" también es el post-deload (3 series), cargado en Hevy.
 
 ### Workout A — próxima: Meso 5, tentativa lun 14/12 (a confirmar) · deloads del lun 07/12 y vie 11/12 ✅ hechos
 | Ejercicio | Último (pre-deload) | Deload 11/12 | Próximo objetivo (post-deload, cargado en Hevy) | Rango → siguiente paso | Cap | Consigna |
@@ -105,18 +103,18 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Weighted Dips | 05/12: +15 × 3×11 @ 7.5/8/8.5 ✅ | +10 × 8/8 @ 6/7 | **+15 × 3×12** | 3×8-12 → +20 | 7-8 (última 8.5) | en cap → +20 |
 | Hanging Leg Raise | 05/12: 3×13 @ 8/8/**8.5** (3ª sesión igual) | 9/9 @ 7/7 | BW × 3×13 | consolidar → 3×10-15 | 7-8 | las 3 a ≤8 → 3×14 |
 
-### Extra — próxima: dom 13/12 (semana 6, DELOAD)
-| Ejercicio | Último | Próximo objetivo (DELOAD) | Post-deload | Rango → siguiente paso | Cap | Consigna |
+### Extra — próxima: Meso 5, tentativa dom 20/12 (a confirmar) · deload del dom 13/12 ✅ hecho
+| Ejercicio | Último (pre-deload) | Deload 13/12 | Próximo objetivo (post-deload, cargado en Hevy) | Rango → siguiente paso | Cap | Consigna |
 |---|---|---|---|---|---|---|
-| Pull-Up — SIEMPRE 1º (+2 aproximaciones) | 06/12: 6/6/6 @ 7.5/8/**8.5** | BW × 2×4 | BW × 6/6/6 (consolidar: cortar en 8) | 3×5-8 | ≤8 estricto | DELOAD · RPE 5-6 · aproximaciones igual |
-| Bench Press | 06/12: 72.5 × 3×8 @ 7.5/7.5/8 ✅ | 65 × 2×8 | **72.5 × 3×9** | 3×8-10 → 75 | ≤8 | DELOAD · RPE 5-6 |
-| 🦵 Pierna (dom 13 = Leg Extension, superset con lateral) | ext 06/12: 91 × 3×13 @ 7.5/8/**8.5** (igual que el 01/12) · curl 05/12: 56 × 3×12 @ 7/7.5/**8.5** | ext 84 × 2×12 | ext 91 × 3×13 (consolidar: las 3 a ≤8) | curl 3×8-12 · ext 3×12-15 | 8 | DELOAD · Domingo = extensión |
-| Lateral Raise (DB) | 06/12: **15** × 3×10 @ 7.5/8/8.5 (la de 14 estaba ocupada, confirmado por Manuel; pautado 14 × 3×12) · 30/11: 12.5 × 3×15 | 12.5 × 2×12 | 14 × 3×12 · si la de 14 está ocupada: 15 × 3×10 | 3×12-15 → siguiente mancuerna | 8 (última 9) | DELOAD · RPE 5-6 |
-| Preacher Curl (barra) | 06/12: hecho con **mancuerna** 17.5 × 10/8/8 @ 8/8.5/9 (la barra estaba ocupada, confirmado por Manuel; no comparable) · 30/11: barra 34 × 3×10 @ 7.5/8/8.5 | barra 31.5 × 2×10 | barra 34 × 3×11 · si la barra está ocupada: mancuerna, anotarlo | 3×10-12 → 36.5 (?) | 8 (última 9) | DELOAD · RPE 5-6 · barra |
-| Overhead Triceps Ext (cable) | 06/12: 35 × 3×12 @ 7.5/8/8.5 ✅ (techo en cap) | 30 × 2×10 | **40 × 3×10** (sube de placa, piso del rango) | 3×10-12 → siguiente placa (?) | 8 (última 9) | DELOAD · polea habitual |
-| Wrist Curl | 06/12: no lo hizo (falta de tiempo, confirmado) · 30/11: 20 × 3×10 @ 7/8/8.5 🚩 (peso sin confirmar) · 22/11: 18 × 3×13 | 15 × 2×12 | 18 × 3×14 | 3×12-15 | 8 (última 9) | DELOAD · RPE 5-6 |
-| Crunch (Weighted) | 06/12: 15 × 3×15 @ 7/7.5/8 ✅ | 12.5 × 2×15 | 15 × 3×15 | referencia fija | 7-8 | DELOAD · RPE 5-6 |
-| Oblique Crunch | 06/12: 3×15 @ 7/7/7.5 ✅ | BW × 2×10 | BW × 3×15 | — | 7-8 | DELOAD · RPE 5-6 |
+| Pull-Up — SIEMPRE 1º (+2 aproximaciones) | 06/12: 6/6/6 @ 7.5/8/**8.5** | 4/4 @ 6/6 | BW × 6/6/6 (consolidar: cortar en 8) | 3×5-8 | ≤8 estricto | cortar en RPE 8 |
+| Bench Press | 06/12: 72.5 × 3×8 @ 7.5/7.5/8 ✅ | 65 × **10**/8 @ 6/6 (pautado 2×8) | **72.5 × 3×9** | 3×8-10 → 75 | ≤8 | las 3 a ≤8 → 3×10 |
+| 🦵 Pierna (dom = Leg Extension, superset con lateral; si el Extra cae lun/vie = Leg Curl) | ext 06/12: 91 × 3×13 @ 7.5/8/**8.5** (igual que el 01/12) · curl 05/12: 56 × 3×12 @ 7/7.5/**8.5** | ext 84 × 12/12 @ 6/7 | ext 91 × 3×13 (consolidar: las 3 a ≤8) · curl 56 × 3×12 | curl 3×8-12 · ext 3×12-15 | 8 | Domingo = extensión |
+| Lateral Raise (DB) | 06/12: **15** × 3×10 @ 7.5/8/8.5 (la de 14 estaba ocupada, confirmado por Manuel; pautado 14 × 3×12) · 30/11: 12.5 × 3×15 | 12.5 × 12/12 @ 6/7 | 14 × 3×12 · si la de 14 está ocupada: 15 × 3×10 | 3×12-15 → siguiente mancuerna | 8 (última 9) | anotar si usó la de 15 |
+| Preacher Curl (barra) | 06/12: hecho con **mancuerna** 17.5 × 10/8/8 @ 8/8.5/9 (barra ocupada; no comparable) · 30/11: barra 34 × 3×10 @ 7.5/8/8.5 | barra 31.5 × 10/10 @ 6/7 | barra 34 × 3×11 · si la barra está ocupada: mancuerna, anotarlo | 3×10-12 → 36.5 (?) | 8 (última 9) | barra |
+| Overhead Triceps Ext (cable) | 06/12: 35 × 3×12 @ 7.5/8/8.5 ✅ (techo en cap) | 30 × 10/10 @ 6/7 | **40 × 3×10** (sube de placa, piso del rango) | 3×10-12 → siguiente placa (?) | 8 (última 9) | polea habitual |
+| Wrist Curl | 06/12: no lo hizo · 30/11: 20 × 3×10 @ 7/8/8.5 🚩 (peso sin confirmar) · 22/11: 18 × 3×13 | 15 × 12/12 @ 6/6 | 18 × 3×14 | 3×12-15 | 8 (última 9) | — |
+| Crunch (Weighted) | 06/12: 15 × 3×15 @ 7/7.5/8 ✅ | 🚩 15 × 3×15 @ 6/7/7 (pautado 12.5 × 2×15: no hizo deload acá) | 15 × 3×15 | referencia fija | 7-8 | — |
+| Oblique Crunch | 06/12: 3×15 @ 7/7/7.5 ✅ | 🚩 3×15 @ 6/7/7.5 (pautado 2×10: no hizo deload acá) | BW × 3×15 | — | 7-8 | — |
 
 ## Cardio — Meso 5, mar y jue mientras no haya fútbol (propuesta del coach 13/12, a confirmar por Manuel)
 Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica para el fútbol 7) ·
@@ -177,8 +175,13 @@ Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica pa
 - **B post-deload (pendiente de Manuel):** B quedó cargada en Hevy con los objetivos post-deload y pierna = Leg
   Extension, suponiendo que el próximo B es el mié 16/12 (patrón de semana impar). El Meso 5 no está armado: si
   cambia el día (pierna), se rotan accesorios o se reordena la semana, hay que reescribirla.
-- **Deload cargado:** solo el Extra tiene en Hevy el deload de la semana 6 (A y B ya lo hicieron). Si Manuel quiere
-  estirarlo o cambiar algún peso, avisar y se reescriben.
+- **🔔 Cierre del Meso 4 pendiente (decisión de Manuel, anotado por la tarea programada el 13/12):** las 4 sesiones
+  del deload están hechas. Falta: resumen del bloque, rotación de 2-3 accesorios por rutina, días/pierna del Meso 5
+  sin fútbol y plan para las fiestas. Hasta que se arme, A, B y Extra quedan en Hevy con los objetivos post-deload
+  del Meso 4 (patrón de semana impar: A lun 14 · B mié 16 · A vie 18 · Extra dom 20). Si el Meso 5 cambia algo,
+  hay que reescribirlas.
+- **Extra del 13/12 (deload), para confirmar con Manuel:** bench 65 × 10/8 (pautado 2×8: ¿2 reps de más en la 1ª o
+  mislog?) · crunch y oblicuos hechos completos (15 × 3×15 y 3×15) en vez del deload. Ningún objetivo cambia.
 - **Respuestas de Manuel sobre el Extra del 06/12:** la mancuerna de 14 y la barra de preacher estaban ocupadas
   (sustituciones puntuales, no cambian el plan) · el wrist curl lo salteó por tiempo. La mancuerna de 15 existe →
   el rear delt sube a 15 × 3×10 después del deload.

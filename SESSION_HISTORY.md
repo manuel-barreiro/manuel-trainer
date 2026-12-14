@@ -19,6 +19,29 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Extra — Domingo 13/12/2026 (Meso 4, semana 6 — DELOAD; un día de descanso tras el A del vie 11)
+🔗 hevy.com/workout/153d04f3-2169-464a-8c1e-9429d22f68c5
+
+**Lecturas (6 de 9 calcados del deload; bench con reps de más y los dos abs sin deload — sin cambios de objetivo):**
+- Como estaba pautado, en 2 series: Pull-Up 4/4 @ 6/6 · Leg Ext 84 × 12/12 @ 6/7 · Lateral DB 12.5 × 12/12 @ 6/7 ·
+  Preacher (barra) 31.5 × 10/10 @ 6/7 · OH Triceps 30 × 10/10 @ 6/7 · Wrist Curl 15 × 12/12 @ 6/6.
+- **🔼 Bench 65 × 10/8 @ 6/6** — pautado 2×8: la 1ª serie salió con 10. Sin nota (¿se le fueron dos reps o
+  mislog?). A RPE 6 no altera el deload. Objetivo post-deload sin cambio: 72.5 × 3×9.
+- **🚩 Crunch 15 × 15/15/15 @ 6/7/7** — pautado 12.5 × 2×15: lo hizo completo (peso y 3 series). Es la
+  referencia fija; RPE medio punto a un punto debajo del 06/12 (7/7.5/8). Objetivo igual: 15 × 3×15.
+- **🚩 Oblique 15/15/15 @ 6/7/7.5** — pautado 2×10: también completo. Objetivo igual: 3×15.
+- Orden: hizo la leg extension antes del bench (en la rutina va después, en superset con el lateral, que hizo
+  después del bench). Sin efecto en deload.
+- Los objetivos post-deload quedan igual (pull-up 6/6/6 · bench 72.5 × 3×9 · ext 91 × 3×13 · lateral 14 × 3×12 ·
+  preacher barra 34 × 3×11 · tríceps 40 × 3×10 · wrist 18 × 3×14 · crunch 15 × 3×15 · oblicuos 3×15).
+
+**Contexto:** domingo a la tarde, sábado de descanso y sin fútbol. Cierra la semana 6 y las sesiones del Meso 4.
+Registrado por la tarea programada. La rutina quedó cargada con los objetivos POST-DELOAD (3 series; pierna = Leg
+Extension, suponiendo Extra el dom 20/12). El Meso 5 no está armado: cierre de bloque, rotación de accesorios y
+días quedan como decisión de Manuel.
+
+---
+
 ## ✅ Workout A — Viernes 11/12/2026 (Meso 4, semana 6 — DELOAD; dos días de descanso tras el B del mar 08)
 🔗 hevy.com/workout/888f19d7-bc42-41cf-a1e6-a65ac892fd37
 
