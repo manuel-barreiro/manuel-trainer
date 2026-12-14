@@ -34,6 +34,10 @@ El split A/B alterna cada semana:
   proteicas — le disparan acné.** Detalle completo en `NUTRITION.md`.
 - **Trabajo:** Desde casa, 8-10 hs/día sentado.
 - **Receso de fútbol:** todo diciembre 2026 sin jugar; vuelta estimada a mediados de enero 2027.
+  Durante el receso, martes = intervalos corriendo y jueves = caminata inclinada (piques en enero).
+  El detalle vive en la sección "Cardio" de `CURRENT_PLAN.md`.
+- **Capacidad aeróbica (dicho por Manuel el 13/12/2026):** en el fútbol 7 se ahoga mucho; mete un par
+  de piques y no puede más. Quiere mejorarlo y también verse mejor para el verano.
 - **Fútbol 3×/semana** (martes, jueves, sábado) → cubre el volumen de tren inferior.
   NO se programa pierna en el gym salvo Leg Extension en superset.
 

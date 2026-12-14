@@ -12,7 +12,11 @@ verificación y el respaldo.
    workout sin registrar, registralo primero (flujo de `/log`) — así la sesión de hoy sale con
    los objetivos correctos.
 2. Determiná qué toca HOY con el calendario de `CURRENT_PLAN.md`:
-   - Si hoy no es día de gym → decilo en una línea y tirá la próxima sesión con fecha.
+   - Si hoy no es día de gym → mirá si `CURRENT_PLAN.md` tiene una sección **"Cardio"** vigente
+     para hoy. Si la tiene, devolvé esa sesión: la fila de la semana, la entrada en calor y las
+     consignas de intensidad (más los abs opcionales si corresponde). Preguntá cómo salió la
+     sesión de cardio anterior si la columna "Hecho" está vacía, y anotala.
+   - Si no hay gym ni cardio → decilo en una línea y tirá la próxima sesión con fecha.
    - Semana de **deload** → 2 series por ejercicio, -10% de peso, RPE 5-6.
 3. **Chequeá la rutina de Hevy** (`get_user_routines`) contra "Próximo objetivo" del plan,
    incluida la pierna del día. Si difiere, corregila (`HEVY.md`) y avisá en una línea.

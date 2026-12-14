@@ -116,17 +116,22 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Crunch (Weighted) | 06/12: 15 × 3×15 @ 7/7.5/8 ✅ | 🚩 15 × 3×15 @ 6/7/7 (pautado 12.5 × 2×15: no hizo deload acá) | 15 × 3×15 | referencia fija | 7-8 | — |
 | Oblique Crunch | 06/12: 3×15 @ 7/7/7.5 ✅ | 🚩 3×15 @ 6/7/7.5 (pautado 2×10: no hizo deload acá) | BW × 3×15 | — | 7-8 | — |
 
-## Cardio — Meso 5, mar y jue mientras no haya fútbol (propuesta del coach 13/12, a confirmar por Manuel)
+## Cardio — Meso 5, mar y jue mientras no haya fútbol (✅ confirmado por Manuel el 13/12)
+**Vigente del mar 15/12 al jue 14/01.** Si Manuel pregunta qué toca un martes o un jueves, la respuesta
+sale de esta sección (`/hoy` la lee). **Registro:** el cardio no pasa por Hevy; Manuel cuenta por chat cómo
+salió y el coach lo anota en la columna "Hecho" y decide si sube de escalón o repite.
+**Por qué existe:** Manuel se ahoga tras un par de piques en el fútbol 7 (objetivo 1: capacidad aeróbica
+para la vuelta de enero) y quiere moverse más para el verano (objetivo 2: gasto extra sin fatiga).
 Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica para el fútbol 7) ·
 **jueves = caminata inclinada** (gasto extra de baja fatiga). ~65 min por semana en total.
 
-| Semana | Martes — intervalos corriendo (cinta al 1% o cancha) | Jueves |
-|---|---|---|
-| 1 (15 y 17/12) | 6×1' fuerte / 2' caminando | Caminata inclinada 25-30' (8-10%, ~5 km/h) |
-| 2 (22 y 24/12) | 5×2' / 2' caminando | Caminata inclinada 30' (10-12%) |
-| 3 (29 y 31/12) | 4×3' / 3' caminando | Caminata inclinada 30-35' |
-| 4 (05 y 07/01) | 4×3' / 3' (4×4' si la semana 3 salió pareja) | Piques en cancha o plaza: 2 × (6 × 30 m), 25" entre piques, 4' entre series |
-| 5 (12 y 14/01) | 4×4' / 3' trote suave o caminar | Piques: 3 × (6 × 30 m) |
+| Semana | Martes — intervalos corriendo (cinta al 1% o cancha) | Jueves | Hecho |
+|---|---|---|---|
+| 1 (15 y 17/12) | 6×1' fuerte / 2' caminando | Caminata inclinada 25-30' (8-10%, ~5 km/h) |  |
+| 2 (22 y 24/12) | 5×2' / 2' caminando | Caminata inclinada 30' (10-12%) |  |
+| 3 (29 y 31/12) | 4×3' / 3' caminando | Caminata inclinada 30-35' |  |
+| 4 (05 y 07/01) | 4×3' / 3' (4×4' si la semana 3 salió pareja) | Piques en cancha o plaza: 2 × (6 × 30 m), 25" entre piques, 4' entre series |  |
+| 5 (12 y 14/01) | 4×4' / 3' trote suave o caminar | Piques: 3 × (6 × 30 m) |  |
 
 - **Intensidad del intervalo: fuerte y parejo, NO a full** (8 de 10; un pique a full dura 10-15").
   Referencia: no podés decir más de 2-3 palabras, pero al terminar podrías seguir 30" más. Todos los
