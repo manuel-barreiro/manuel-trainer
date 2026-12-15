@@ -35,8 +35,8 @@
 - **🚩 Cable Row: no lo hizo. Dumbbell Row 25 × 10/10/10 @ 7/7.5/7.5** — nota de Manuel: "estaban ocupadas
   las poleas v grip row". Sustitución puntual, no comparable (18/11: DB row 22 × 3×12 @ 7.5/8/8). Objetivo sin
   progresar: 120 lb × 3×12.
-- **🚩 Rear Delt 14 × 11/11/11 @ 7/7.5/8** — pautado 15 × 3×10. Usó la de 14, sin nota (¿la de 15 ocupada?).
-  Objetivo sin progresar: 15 × 3×10.
+- **🚩 Rear Delt 14 × 11/11/11 @ 7/7.5/8** — pautado 15 × 3×10. Usó la de 14 porque la de 15 estaba ocupada
+  (confirmado por Manuel el 14/12). Sustitución puntual; objetivo igual: 15 × 3×10.
 
 **Contexto:** lunes a la tarde, día seguido al Extra del dom 13 (que fue deload a RPE 6), sin fútbol. El Meso 5
 no está armado: se entrenó con la rutina del Meso 4 y los objetivos post-deload. Registrado por la tarea

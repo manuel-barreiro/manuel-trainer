@@ -92,7 +92,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | Seated Cable Row (V) | 02/12: 54.4 (120 lb) × 3×12 @ 7.5/8/**8.5** | 🚩 no lo hizo: **Dumbbell Row 25 × 3×10 @ 7/7.5/7.5** (poleas ocupadas, nota de Manuel; 18/11: DB row 22 × 3×12 @ 7.5/8/8) | 54.4 (120 lb) × 3×12 (sin progresar) | consolidar → 3×10-12 → 130 lb | 7-8 | las 3 a ≤8 → 130 lb |
 | OH Single Carry | 02/12: 22 × 3×60" | 24 × 3×50" ✅ | **24 × 3×55"** | 3×50-60" → +2 kg | — | → 3×60" · ojo el izquierdo |
 | Seated Incline Curl (DB) | 02/12: 14 × 3×11 @ 7.5/8/9 | 14 × 3×12 @ 7.5/8/8.5 ✅ (techo en cap) | **15 × 3×10** (siguiente mancuerna, piso del rango) | 3×10-12 → siguiente mancuerna | 8 (última 9) | piso del rango |
-| Rear Delt Reverse Fly (DB) | 02/12: 14 × 3×15 @ 7.5/8/8.5 | 🚩 **14** × 3×11 @ 7/7.5/8 (pautado 15 × 3×10; sin nota) | 15 × 3×10 (sin progresar) | 3×10-15 → subir | 8 (última 9) | anotar si usa otra mancuerna |
+| Rear Delt Reverse Fly (DB) | 02/12: 14 × 3×15 @ 7.5/8/8.5 | **14** × 3×11 @ 7/7.5/8 (pautado 15 × 3×10; la de 15 estaba ocupada, confirmado por Manuel) | 15 × 3×10 (sin progresar) | 3×10-15 → subir | 8 (última 9) | anotar si usa otra mancuerna |
 | Ab Wheel | 02/12: 3×14 @ 7.5/8/**8.5** | 3×14 @ 7/7.5/8 ✅ | **BW × 3×15** | 3×12-15 → más dificultad (decisión de Manuel) | 7-8 | las 3 a ≤8 |
 
 ### Workout B — próxima: Meso 5, tentativa mié 16/12 (a confirmar) · deload del mar 08/12 ✅ hecho tal cual (2 series, RPE 6-7)
@@ -163,7 +163,7 @@ Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica pa
 ## Pendientes
 - **A del lun 14/12 (anotado por la tarea programada), para confirmar con Manuel:**
   · **Leg curl → 63 kg:** la placa siguiente a 56 está inferida (placas de 7 kg), no confirmada. Si no es 63, anotar el peso real.
-  · **Rear delt con 14 × 3×11** en vez de 15 × 3×10, sin nota: ¿la de 15 estaba ocupada? Objetivo sin progresar (15 × 3×10).
+  · ✅ **Rear delt con 14 × 3×11** en vez de 15 × 3×10: **la de 15 estaba ocupada (confirmado por Manuel el 14/12)**. Sustitución puntual; el objetivo sigue en 15 × 3×10.
   · **Remo con mancuerna 25 × 3×10** en lugar del cable row (poleas ocupadas): el cable row sigue en 120 lb × 3×12.
   · **Incline 30 × 3×8 @ 7.5/8/8.5 por segunda sesión igual** (02/12 y 14/12). Si se repite una tercera, aplicar la receta 1 (8/8/7 a RPE limpio) o revisar.
   · **Chin-up:** el próximo objetivo es 3×8; si sale limpio cierra el escalón 3×6-8 y el rango pasa a 3×8-10 (va con el armado del Meso 5).
