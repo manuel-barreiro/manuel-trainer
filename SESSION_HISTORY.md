@@ -19,6 +19,32 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout A — Lunes 14/12/2026 (Meso 5, semana 1 provisoria — primera sesión post-deload; día seguido al Extra del dom 13)
+🔗 hevy.com/workout/a7f3c216-117f-418e-a86f-879ab4a297c9
+
+**Lecturas (5 de 8 en objetivo — tres progresiones concretadas tras el deload; dos flags de equipamiento):**
+- **✅ Chin-Up 8/8/7 @ 7.5/8/8** — lo pautado, en cap estricto (02/12: 8/7/7 @ 7.5/7.5/8) → 8/8/8.
+- **✅ Leg Curl 56 × 12/12/12 @ 7/7.5/8** — techo del rango con las 3 en cap (05/12: la 3ª a 8.5) → **63 × 3×8**
+  (siguiente placa, piso del rango; 63 inferido por placas de 7 kg, a confirmar).
+- **✅ OH Carry 24 × 3×50"** — primer día con la de 24, completo → 3×55".
+- **✅ Incline Curl 14 × 12/12/12 @ 7.5/8/8.5** — techo del rango con la última en cap (02/12: 3×11 @ 7.5/8/9)
+  → **15 × 3×10** (siguiente mancuerna, piso del rango).
+- **✅ Ab Wheel 14/14/14 @ 7/7.5/8** — las 3 en cap, medio punto abajo del 02/12 (7.5/8/8.5) → 3×15.
+- **🔁 Incline 30 × 8/8/8 @ 7.5/8/8.5** — calcado del 02/12: la 3ª medio punto fuera de cap → repetir 3×8.
+  Lo hizo después del superset chin-up + leg curl (en la rutina va primero).
+- **🚩 Cable Row: no lo hizo. Dumbbell Row 25 × 10/10/10 @ 7/7.5/7.5** — nota de Manuel: "estaban ocupadas
+  las poleas v grip row". Sustitución puntual, no comparable (18/11: DB row 22 × 3×12 @ 7.5/8/8). Objetivo sin
+  progresar: 120 lb × 3×12.
+- **🚩 Rear Delt 14 × 11/11/11 @ 7/7.5/8** — pautado 15 × 3×10. Usó la de 14, sin nota (¿la de 15 ocupada?).
+  Objetivo sin progresar: 15 × 3×10.
+
+**Contexto:** lunes a la tarde, día seguido al Extra del dom 13 (que fue deload a RPE 6), sin fútbol. El Meso 5
+no está armado: se entrenó con la rutina del Meso 4 y los objetivos post-deload. Registrado por la tarea
+programada. A reescrita en Hevy (pierna = Leg Curl 63 × 3×8, suponiendo A el vie 18/12); en B y Extra se
+actualizó la nota de pierna (alternativa leg curl 63 × 3×8).
+
+---
+
 ## ✅ Extra — Domingo 13/12/2026 (Meso 4, semana 6 — DELOAD; un día de descanso tras el A del vie 11)
 🔗 hevy.com/workout/153d04f3-2169-464a-8c1e-9429d22f68c5
 
