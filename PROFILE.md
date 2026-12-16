@@ -61,7 +61,11 @@ El split A/B alterna cada semana:
 - **Una sola fuente por sesión: la Fitbit.** El 25/10 Bevel mostró la sesión duplicada ("Workout
   Extra" de Hevy vía Apple Health + "Strength training" de la Fitbit vía Google Health). Se
   apagó la escritura de entrenamientos de **Hevy → Apple Health**; la sesión entra a Bevel solo
-  por la Fitbit (auto-detección). Apple Watch: solo cronómetro, nunca un entrenamiento.
+  por la Fitbit (auto-detección). Apple Watch: solo cronómetro, nunca un entrenamiento **de gym**.
+- **Cardio con Apple Watch (visto el 15/12/2026):** los intervalos del martes los grabó como
+  "Outdoor Run" con intervalos programados (calentamiento / work / recovery). Ese entrenamiento
+  queda en Apple Health y es la fuente del registro de cardio. A confirmar: si Bevel lo muestra
+  duplicado con la auto-detección de la Fitbit.
 
 ## Características conocidas del logging (NO son datos faltantes)
 - **Carries sin RPE — por diseño, no es un hueco.** Los ejercicios time-based en Hevy

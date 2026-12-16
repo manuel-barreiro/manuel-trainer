@@ -40,7 +40,7 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 | **4** | 23/11 → 29/11 | A ✅ (lun 23) · B ✅ (mié 25) · A ✅ (vie 27) · ~~Extra (dom 29)~~ ❌ cansancio → pasa al lun 30 |
 | **5** | 30/11 → 06/12 | Extra ✅ (lun 30) · B ✅ (mar 01) · A ✅ (mié 02) · B ✅ (sáb 05, corrido del vie 04) · Extra ✅ (dom 06) — **pico** (BAB + Extra del dom 29 corrido) |
 | **6** | 07/12 → 13/12 | A ✅ (lun 07) · B ✅ (mar 08) · A ✅ (vie 11) · Extra ✅ (dom 13) — **DELOAD** (2 series por ejercicio, -10% peso, RPE 5-6) |
-| Meso 5 · 1 (provisoria, bloque sin armar) | 14/12 → 20/12 | A ✅ (lun 14) · B (mié 16) · A (vie 18) · Extra (dom 20) — cardio mar 15 y jue 17 |
+| Meso 5 · 1 (provisoria, bloque sin armar) | 14/12 → 20/12 | A ✅ (lun 14) · B (mié 16) · A (vie 18) · Extra (dom 20) — cardio mar 15 ✅ y jue 17 |
 
 ## Reglas del bloque (además de la skill)
 - **🦵 Pierna por DÍA DE SEMANA, no por rutina:** Lun y Vie = **Leg Curl** · Mié y Dom =
@@ -123,6 +123,9 @@ Patrón: semana impar **A · B · A · Extra** · semana par **B · A · B · Ex
 **Vigente del mar 15/12 al jue 14/01.** Si Manuel pregunta qué toca un martes o un jueves, la respuesta
 sale de esta sección (`/hoy` la lee). **Registro:** el cardio no pasa por Hevy; Manuel cuenta por chat cómo
 salió y el coach lo anota en la columna "Hecho" y decide si sube de escalón o repite.
+**Desde el 15/12 lo graba con el Apple Watch (Outdoor Run con intervalos):** mientras no haya una
+integración, manda dos capturas de Fitness: el resumen y la pantalla **Intervals abierta** (tocar
+"Intervals >"), que es la que trae el ritmo de cada intervalo y decide el escalón.
 **Por qué existe:** Manuel se ahoga tras un par de piques en el fútbol 7 (objetivo 1: capacidad aeróbica
 para la vuelta de enero) y quiere moverse más para el verano (objetivo 2: gasto extra sin fatiga).
 Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica para el fútbol 7) ·
@@ -130,7 +133,7 @@ Dos objetivos, dos herramientas: **martes = intervalos** (capacidad aeróbica pa
 
 | Semana | Martes — intervalos corriendo (cinta al 1% o cancha) | Jueves | Hecho |
 |---|---|---|---|
-| 1 (15 y 17/12) | 6×1' fuerte / 2' caminando | Caminata inclinada 25-30' (8-10%, ~5 km/h) |  |
+| 1 (15 y 17/12) | 6×1' fuerte / 2' caminando | Caminata inclinada 25-30' (8-10%, ~5 km/h) | **Mar 15 ✅ (lectura parcial)** — en calle, Apple Watch, 18:59. Calentamiento 10' / 1.49 km @ 6'40". Intervalos 1 y 2: 233 m @ 4'17" y 234 m @ 4'16" (parejos), recuperaciones 153 y 171 m caminando. Intervalos 3 a 6: **sin ver** (la captura corta la lista). FC media 143 · esfuerzo "Hard". Total del reloj 8.36 km / 54:57; los últimos 3.36 km salen a ~5'21"/km con el pulso bajo → a confirmar si el reloj siguió grabando después de terminar. **Escalón: pendiente** hasta ver los 6 intervalos. |
 | 2 (22 y 24/12) | 5×2' / 2' caminando | Caminata inclinada 30' (10-12%) |  |
 | 3 (29 y 31/12) | 4×3' / 3' caminando | Caminata inclinada 30-35' |  |
 | 4 (05 y 07/01) | 4×3' / 3' (4×4' si la semana 3 salió pareja) | Piques en cancha o plaza: 2 × (6 × 30 m), 25" entre piques, 4' entre series |  |
