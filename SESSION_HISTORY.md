@@ -19,6 +19,28 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout B — Miércoles 16/12/2026 (Meso 5, semana 1 provisoria — segunda sesión post-deload; un día de descanso + cardio del mar 15)
+🔗 hevy.com/workout/3d414f06-127f-4581-98de-b1cfc6be56c4
+
+**Lecturas (4 de 7 en objetivo — row, lateral, carry y leg raise progresan; OHP y extensión calcados por 3ª vez; dips con salto sin pautar):**
+- **✅ Pendlay Row 70 × 9/9/9 @ 7.5/8/8** — las 3 en cap (05/12: la 3ª a 8.5) → 3×10.
+- **✅ Cable Lateral 10 × 13/13/13 @ 7/7.5/7.5** — holgado (25/11: 10 × 3×13 @ 7.5/8.5/8.5). Sin nota de polea; con 10 kg
+  se asume la de siempre → 10 × 3×14.
+- **✅ Suitcase Carry 24 × 3×55"** — completo → 3×60".
+- **✅ Hanging Leg Raise 13/13/13 @ 7.5/8/8** — en cap tras tres sesiones con la 3ª a 8.5 → 3×14.
+- **🔁 OHP 45 × 8/8/8 @ 7.5/8/8.5** — tercera sesión calcada (01/12, 05/12, 16/12), ahora post-deload y sin fútbol:
+  meseta real → **receta 1: 45 × 8/8/7** a RPE limpio, después 3×8 limpio y recién ahí 47.5.
+- **🔁 Leg Extension 91 × 13/13/13 @ 7.5/8/8.5** — también tercera vez igual (01/12, 06/12, 16/12). Objetivo sin cambio
+  (91 × 3×13); si se repite, decidir receta 1 o revisar (pendiente).
+- **🚩 Dips +20 × 9/9/9 @ 7.5/8/8.5** — pautado +15 × 3×12. Subió a +20 por su cuenta, sin nota (05/12: +15 × 3×11
+  @ 7.5/8/8.5). Dentro del cap de dips, pero el salto no está confirmado → objetivo sin progresar: repetir +20 × 3×9.
+
+**Contexto:** miércoles a la tarde, martes con intervalos en la calle, sin fútbol. Orden de la rutina respetado.
+Registrado por la tarea programada. B reescrita en Hevy suponiendo el próximo B el **lun 21/12** (patrón de semana par
+B · A · B · Extra) → pierna = Leg Curl 63 × 3×8. A y Extra sin cambios (ya coincidían con el plan).
+
+---
+
 ## ✅ Workout A — Lunes 14/12/2026 (Meso 5, semana 1 provisoria — primera sesión post-deload; día seguido al Extra del dom 13)
 🔗 hevy.com/workout/a7f3c216-117f-418e-a86f-879ab4a297c9
 
