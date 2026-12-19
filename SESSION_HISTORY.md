@@ -19,6 +19,25 @@
 
 # BLOQUE ACTUAL — Mesociclo 4 (arrancó LUNES 02/11/2026)
 
+## ✅ Workout A — Viernes 18/12/2026 (Meso 5, semana 1 provisoria — tercera sesión post-deload; un día de descanso tras el B del mié 16)
+🔗 hevy.com/workout/19f446fa-e26b-44bf-aeed-a7d6364e9698
+
+**Lecturas (4 de 8 progresan — incline consolidado; tres consolidaciones por la 3ª serie a 8.5; incline curl por debajo):**
+- **✅ Incline 30 × 8/8/8 @ 7.5/8/8** — las 3 en cap tras dos sesiones con la 3ª a 8.5 (02/12, 14/12) → 3×9. Esta vez lo hizo primero, como está en la rutina.
+- **✅ Leg Curl 63 × 8/8/8 @ 7.5/7.5/8** — primera con la placa de 63 (queda confirmada), en cap → 63 × 3×9.
+- **✅ OH Carry 24 × 3×55"** — completo → 3×60".
+- **✅ Rear Delt 15 × 10/10/10 @ 7.5/8/8.5** — primera con la de 15, en cap de aislamiento → 15 × 3×11.
+- **🔁 Chin-Up 8/8/8 @ 7/7.5/8.5** — llegó a 3×8 pero la 3ª a 8.5 con cap estricto 8 → consolidar 8/8/8. El escalón 3×6-8 sigue sin cerrar.
+- **🔁 Cable Row 55 × 12/12/12 @ 7/8/8.5** — anotado 55 (el stack es en libras: 120 lb = 54.4; se asume 120 lb). Igual que el 02/12 (7.5/8/8.5) → consolidar 3×12.
+- **🔁 Ab Wheel 15/15/15 @ 7.5/8/8.5** — techo del rango, 3ª fuera de cap (14/12: 3×14 @ 7/7.5/8) → consolidar 3×15.
+- **🚩 Incline Curl 15 × 10/10/7 @ 7.5/9.5/9** — primera con la de 15 (14/12: 14 × 3×12 @ 7.5/8/8.5). 2ª fuera de cap y 3ª bajo el piso → repetir 15 × 3×10, cortando la 2ª en RPE 8.
+
+**Contexto:** viernes a la tarde (18:04), un día de descanso tras el B del mié 16, sin fútbol; jueves de cardio (caminata, sin registro todavía).
+Registrado por la tarea programada. A reescrita en Hevy suponiendo el próximo A el **mié 23/12** (patrón par) → pierna = Leg Extension
+91 × 3×13. B reescrita con Leg Curl 63 × 3×9 (lun 21/12); Extra solo con la nota de pierna actualizada.
+
+---
+
 ## ✅ Workout B — Miércoles 16/12/2026 (Meso 5, semana 1 provisoria — segunda sesión post-deload; un día de descanso + cardio del mar 15)
 🔗 hevy.com/workout/3d414f06-127f-4581-98de-b1cfc6be56c4
 
